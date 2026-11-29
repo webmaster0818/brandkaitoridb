@@ -262,6 +262,30 @@ export default function RolexSoubaPage() {
               <li>・同じ世代の中では、箱・保証書の有無と状態（「美品」などの記載）で価格が分かれます。年式だけで相場は決まりません。</li>
               <li>・各世代とも単品の落札は1件ずつの比較です。件数が少ないため、目安として読んでください。</li>
             </ul>
+            <h3 className="text-lg text-ink mt-10 mb-3">旧型番（ヴィンテージ）の落札例 — 20年以上前のリファレンス</h3>
+            <p className="text-[0.9rem] leading-relaxed text-ink-soft mb-4">
+              「何十年前のロレックスはいくらで売れるか」を確かめるため、旧型番4つ（出品タイトルに書かれた製造年は1960〜80年代）の落札実績を集めました（取得日2026年11月30日・オークファン集計とYahoo!オークションの落札一覧で確認）。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="table-lux min-w-[760px]">
+                <thead>
+                  <tr><th>型番（モデル）</th><th>落札件数（集計期間）</th><th>平均落札価格</th><th>単品の最高落札価格</th><th>落札日</th><th>出典</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>5513（サブマリーナ（ノンデイト））</td><td>22件（直近30日）</td><td>17,767円</td><td>2,010,345円</td><td>2026年10月7日</td><td className="whitespace-nowrap"><a href="https://aucfan.com/intro/q-~a5eda5eca5c3a5afa5b92035353133/" target="_blank" rel="noopener noreferrer" className="text-gold underline underline-offset-2">オークファン</a>{" / "}<a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E3%83%AD%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%205513/0/" target="_blank" rel="noopener noreferrer" className="text-gold underline underline-offset-2">ヤフオク</a></td></tr>
+                  <tr><td>1675（GMTマスター）</td><td>38件（直近30日）</td><td>117,495円</td><td>1,872,200円</td><td>2026年10月11日</td><td className="whitespace-nowrap"><a href="https://aucfan.com/intro/q-~a5eda5eca5c3a5afa5b92031363735/" target="_blank" rel="noopener noreferrer" className="text-gold underline underline-offset-2">オークファン</a>{" / "}<a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E3%83%AD%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%201675/0/" target="_blank" rel="noopener noreferrer" className="text-gold underline underline-offset-2">ヤフオク</a></td></tr>
+                  <tr><td>1016（エクスプローラーI）</td><td>44件（直近30日）</td><td>24,989円</td><td>—</td><td>—</td><td className="whitespace-nowrap"><a href="https://aucfan.com/intro/q-~a5eda5eca5c3a5afa5b92031303136/" target="_blank" rel="noopener noreferrer" className="text-gold underline underline-offset-2">オークファン</a>{" / "}<a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E3%83%AD%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%201016/0/" target="_blank" rel="noopener noreferrer" className="text-gold underline underline-offset-2">ヤフオク</a></td></tr>
+                  <tr><td>6694（オイスターデイト プレシジョン）</td><td>79件（直近30日）</td><td>178,836円</td><td>693,000円</td><td>2026年11月12日</td><td className="whitespace-nowrap"><a href="https://aucfan.com/intro/q-~a5eda5eca5c3a5afa5b92036363934/" target="_blank" rel="noopener noreferrer" className="text-gold underline underline-offset-2">オークファン</a>{" / "}<a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E3%83%AD%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%206694/0/" target="_blank" rel="noopener noreferrer" className="text-gold underline underline-offset-2">ヤフオク</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ul className="mt-4 space-y-1 text-[0.85rem] leading-relaxed text-ink-soft">
+              <li>・5513：出品タイトルに「初期メーターファースト」と記載のある特殊例。</li>
+              <li>・1675：「ジャンク」と記載のある出品（1,910,705円）を除いた単品の最高値。</li>
+              <li>・1016：落札上位は文字盤・ブレスなどの純正パーツや他の型番で、本体単品の落札を確認できなかった。</li>
+              <li>・平均落札価格は型番のキーワード集計で、純正パーツ・空箱・社外品などの周辺出品を含みます。本体の相場は平均より大きく上側です。</li>
+              <li>・旧型番は文字盤・針・ブレスなどが純正かどうか、オーバーホール歴で価格が大きく変わります。最高値は特殊例として読み、買取査定額は実売より低くなるのが一般的です。</li>
+            </ul>
           </div>
         </div>
       </section>
