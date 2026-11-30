@@ -1,5 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
-// topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大）。fetchedAt＝各ページの取得日。
+// topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
+// 2026-11-30 時点で28ブランド。生成スクリプト: ~/.openclaw/workspace/souba-collect/gen_summary.py
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -307,5 +308,67 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     "topCat": "バッグ",
     "topMax": "205,000円",
     "fetchedAt": "2026年11月24日"
+  },
+  {
+    "slug": "iwc",
+    "name": "IWC",
+    "cats": [
+      "ポルトギーゼ",
+      "パイロットウォッチ",
+      "ポートフィノ",
+      "インジュニア"
+    ],
+    "topCat": "パイロットウォッチ",
+    "topMax": "990,000円",
+    "fetchedAt": "2026年11月30日"
+  },
+  {
+    "slug": "breitling",
+    "name": "ブライトリング",
+    "cats": [
+      "ナビタイマー",
+      "クロノマット",
+      "スーパーオーシャン",
+      "アベンジャー"
+    ],
+    "topCat": "ナビタイマー",
+    "topMax": "1,287,000円",
+    "fetchedAt": "2026年11月30日"
+  },
+  {
+    "slug": "panerai",
+    "name": "パネライ",
+    "cats": [
+      "ルミノール",
+      "ラジオミール",
+      "サブマーシブル"
+    ],
+    "topCat": "ラジオミール",
+    "topMax": "1,838,000円",
+    "fetchedAt": "2026年11月30日"
+  },
+  {
+    "slug": "chopard",
+    "name": "ショパール",
+    "cats": [
+      "ハッピーダイヤモンド",
+      "ミッレミリア",
+      "インペリアーレ"
+    ],
+    "topCat": "ハッピーダイヤモンド",
+    "topMax": "748,000円",
+    "fetchedAt": "2026年11月30日"
+  },
+  {
+    "slug": "franck-muller",
+    "name": "フランクミュラー",
+    "cats": [
+      "トノウカーベックス",
+      "ロングアイランド",
+      "ヴァンガード"
+    ],
+    "topCat": "ヴァンガード",
+    "topMax": "1,109,900円",
+    "fetchedAt": "2026年11月30日"
   }
 ];
