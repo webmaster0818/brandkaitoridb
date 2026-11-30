@@ -4,9 +4,9 @@ import { SITE_URL } from "../lib/site";
 import Breadcrumbs from "../components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "ブランド相場一覧｜28ブランドの買取相場の目安と落札実績",
+  title: "ブランド相場一覧｜29ブランドの買取相場の目安と落札実績",
   description:
-    "ブランド相場の一覧。ルイ・ヴィトン、エルメス、シャネル、ロレックスなど28ブランド（バッグ・財布・時計・ジュエリー・衣類など）の買取相場の目安を、実際に落札された価格をもとに掲載しています。データの集め方も公開しています。",
+    "ブランド相場の一覧。ルイ・ヴィトン、エルメス、シャネル、ロレックスなど29ブランド（バッグ・財布・時計・ジュエリー・衣類など）の買取相場の目安を、実際に落札された価格をもとに掲載しています。データの集め方も公開しています。",
   alternates: { canonical: `${SITE_URL}/souba/` },
 };
 
@@ -53,6 +53,7 @@ const brands4 = [
   { name: "パネライ", slug: "panerai" },
   { name: "ショパール", slug: "chopard" },
   { name: "フランクミュラー", slug: "franck-muller" },
+  { name: "チュードル", slug: "tudor" },
 ];
 
 const brands = [
@@ -76,10 +77,10 @@ export default function SoubaPage() {
           <Breadcrumbs items={[{ label: "実売相場" }]} />
           <p className="eyebrow mt-8 mb-4">MARKET DATA</p>
           <h1 className="text-3xl md:text-4xl leading-snug text-ink">
-            ブランド相場一覧（28ブランドの実売データ）
+            ブランド相場一覧（29ブランドの実売データ）
           </h1>
           <p className="mt-5 max-w-2xl text-[0.95rem] leading-loose text-ink-soft">
-            当サイトの相場データは、業者の広告に載る「参考買取価格」ではなく、実際に売買が成立した価格だけを集計して作ります。第1弾10ブランド（2026年8月）に続き、第2弾10ブランド（2026年9月）、第3弾3ブランドと時計5ブランド（2026年11月）を追加し、計28ブランドの実売データ（出典・取得日付き）を公開中です。データは定期的に再確認し、更新日を明記します。
+            当サイトの相場データは、業者の広告に載る「参考買取価格」ではなく、実際に売買が成立した価格だけを集計して作ります。第1弾10ブランド（2026年8月）に続き、第2弾10ブランド（2026年9月）、第3弾3ブランドと時計6ブランド（2026年11〜12月）を追加し、計29ブランドの実売データ（出典・取得日付き）を公開中です。データは定期的に再確認し、更新日を明記します。
           </p>
         </div>
       </section>
@@ -151,9 +152,9 @@ export default function SoubaPage() {
               </li>
             ))}
           </ul>
-          <h2 className="rule-gold text-2xl text-ink mt-14 mb-4">第4弾の5ブランド（2026年11月取得・時計）</h2>
+          <h2 className="rule-gold text-2xl text-ink mt-14 mb-4">第4弾の6ブランド（2026年11〜12月取得・時計）</h2>
           <p className="max-w-3xl text-[0.92rem] leading-relaxed text-ink-soft mb-8">
-            時計5ブランドを、モデル（コレクション）別に集計しました。第1弾〜第3弾と同じ方法で、オークファンの集計値とYahoo!オークションの落札一覧を照合し、まとめ売り・他ブランド品・部品のみの出品・フリマ出品を除いた単品の最高値だけを掲載しています。集計値が表示されないモデルは「—」としています。
+            時計6ブランドを、モデル（コレクション）別に集計しました。第1弾〜第3弾と同じ方法で、オークファンの集計値とYahoo!オークションの落札一覧を照合し、まとめ売り・他ブランド品・部品のみの出品・フリマ出品を除いた単品の最高値だけを掲載しています。集計値が表示されないモデルは「—」としています。
           </p>
           <ul className="grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3 lg:grid-cols-5 max-w-4xl">
             {brands4.map((b) => (
@@ -169,9 +170,9 @@ export default function SoubaPage() {
       </section>
 
 
-      {/* 28ブランドの一覧表 */}
+      {/* 29ブランドの一覧表 */}
       <section className="mx-auto max-w-6xl px-5 py-14 md:py-18">
-        <h2 className="rule-gold text-2xl text-ink mb-4">28ブランドの最高落札価格一覧</h2>
+        <h2 className="rule-gold text-2xl text-ink mb-4">29ブランドの最高落札価格一覧</h2>
         <p className="max-w-3xl text-[0.92rem] leading-relaxed text-ink-soft mb-6">
           各ブランドページに掲載している実売データのうち、<strong>単品で最も高かった落札価格</strong>を1行ずつまとめました。
           まとめ売り・他ブランド品の混在・フリマ出品を除いた単品出品だけを対象にしています。

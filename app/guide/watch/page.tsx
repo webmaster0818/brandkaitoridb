@@ -28,6 +28,12 @@ const watchBrands = [
   { name: "ブルガリ", slug: "bvlgari", note: "アショーマ・オクトほか（時計カテゴリ）" },
   { name: "タグホイヤー", slug: "tag-heuer", note: "カレラ・アクアレーサー・モナコ・フォーミュラ1" },
   { name: "グランドセイコー", slug: "grand-seiko", note: "スプリングドライブ・クオーツ・メカニカル・ヘリテージ" },
+  { name: "IWC", slug: "iwc", note: "ポルトギーゼ・パイロットウォッチ・ポートフィノ・インジュニア" },
+  { name: "ブライトリング", slug: "breitling", note: "ナビタイマー・クロノマット・スーパーオーシャン・アベンジャー" },
+  { name: "パネライ", slug: "panerai", note: "ルミノール・ラジオミール・サブマーシブル" },
+  { name: "ショパール", slug: "chopard", note: "ハッピーダイヤモンド・ミッレミリア・インペリアーレ" },
+  { name: "フランクミュラー", slug: "franck-muller", note: "トノウカーベックス・ロングアイランド・ヴァンガード" },
+  { name: "チュードル", slug: "tudor", note: "ブラックベイ・ペラゴス・レンジャー・ロイヤル・サブマリーナ" },
 ];
 
 // 査定を左右する確認項目

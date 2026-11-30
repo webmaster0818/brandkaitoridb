@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 2026-11-30 時点で28ブランド。生成スクリプト: ~/.openclaw/workspace/souba-collect/gen_summary.py
+// 生成: scratchpad/gen_summary.py（2026-12-01 時点で29ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -370,5 +370,19 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     "topCat": "ヴァンガード",
     "topMax": "1,109,900円",
     "fetchedAt": "2026年11月30日"
+  },
+  {
+    "slug": "tudor",
+    "name": "チュードル",
+    "cats": [
+      "ブラックベイ",
+      "ペラゴス",
+      "レンジャー",
+      "ロイヤル",
+      "サブマリーナ"
+    ],
+    "topCat": "サブマリーナ",
+    "topMax": "990,110円",
+    "fetchedAt": "2026年12月1日"
   }
 ];

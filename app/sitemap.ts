@@ -38,6 +38,7 @@ const paths = [
   "/souba/panerai/",
   "/souba/chopard/",
   "/souba/franck-muller/",
+  "/souba/tudor/",
   "/reviews/",
   "/reviews/brandoff/",
   "/reviews/ecostyle/",
