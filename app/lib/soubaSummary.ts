@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-01 時点で29ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-03 時点で31ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -384,5 +384,33 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     "topCat": "サブマリーナ",
     "topMax": "990,110円",
     "fetchedAt": "2026年12月1日"
+  },
+  {
+    "slug": "moncler",
+    "name": "モンクレール",
+    "cats": [
+      "ダウンジャケット",
+      "ダウンコート",
+      "ダウンベスト",
+      "マヤ",
+      "カーディガン"
+    ],
+    "topCat": "ダウンジャケット",
+    "topMax": "438,900円",
+    "fetchedAt": "2026年12月3日"
+  },
+  {
+    "slug": "van-cleef-arpels",
+    "name": "ヴァンクリーフ&アーペル",
+    "cats": [
+      "アルハンブラ ネックレス",
+      "アルハンブラ ブレスレット",
+      "ピアス",
+      "リング",
+      "フリヴォル"
+    ],
+    "topCat": "アルハンブラ ネックレス",
+    "topMax": "2,554,400円",
+    "fetchedAt": "2026年12月3日"
   }
 ];

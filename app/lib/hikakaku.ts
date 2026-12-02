@@ -16,6 +16,8 @@ export type HikakakuEntry = {
   score: string;
   /** ratingCount */
   count: number;
+  /** 共通の確認日と違う日に確認した社だけ書く */
+  checkedAt?: string;
 };
 
 export const HIKAKAKU: Record<string, HikakakuEntry> = {
@@ -30,6 +32,7 @@ export const HIKAKAKU: Record<string, HikakakuEntry> = {
   manekiya: { listing: "まねきや", id: "1857", score: "3.22", count: 60 },
   nanboya: { listing: "なんぼや", id: "117", score: "1.83", count: 480 },
   "the-gold": { listing: "ザ・ゴールド（THE GOLD）", id: "1102", score: "2.33", count: 87 },
+  otakaraya: { listing: "おたからや", id: "116", score: "4.72", count: 29457, checkedAt: "2026年12月3日" },
 };
 
 /** 評点を載せない社と、その理由（読者に理由まで見せる） */
@@ -45,4 +48,6 @@ export const HIKAKAKU_NONE: Record<string, string> = {
   ikuraya:
     "ヒカカク！のページは「いくらや 東武宇都宮駅前店」など店舗単位で、確認した4店はいずれも口コミ0件でした。会社全体の評点は存在しないため掲載していません。",
   ribla: "ヒカカク！にページはありますが、口コミ0件のため評点がありません。",
+  daikokuya:
+    "ヒカカク！の「大黒屋(質屋)」のページは、運営会社の名称は同じ株式会社大黒屋ですが、所在地（東京都港区港南）と古物商許可番号（東京都公安委員会許可 第304360609123号）が当ページの会社と異なり、別法人と判断しました。別の会社の評価になるため掲載していません（2026年12月3日確認）。",
 };

@@ -213,7 +213,7 @@ export default async function ReviewDetailPage({
           {HIKAKAKU[r.slug] ? (
             <>
               <p className="text-[0.9rem] leading-relaxed text-ink-soft mb-5">
-                第三者サイトに掲載されている評点を、確認日つきで掲載します（当サイト確認日: {HIKAKAKU_CHECKED_AT}）。
+                第三者サイトに掲載されている評点を、確認日つきで掲載します（当サイト確認日: {HIKAKAKU[r.slug].checkedAt ?? HIKAKAKU_CHECKED_AT}）。
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full text-[0.9rem]">
