@@ -62,6 +62,8 @@ const paths = [
   "/reviews/the-gold/",
   "/reviews/otakaraya/",
   "/reviews/daikokuya/",
+  "/reviews/ecoring/",
+  "/reviews/galleryrare/",
   "/guide/",
   "/guide/houhou/",
   "/guide/cooling-off/",

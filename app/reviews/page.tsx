@@ -5,7 +5,7 @@ import { HIKAKAKU, HIKAKAKU_CHECKED_AT } from "../lib/hikakaku";
 import Breadcrumbs from "../components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "買取業者20社の検証レビュー一覧｜公式情報で確認した項目",
+  title: "買取業者22社の検証レビュー一覧｜公式情報で確認した項目",
   description:
     "ブランド買取業者のレビューを、公式サイトで確認した事実を確認日とともに公開するハブページ。買取方法・手数料・古物商許可を一次確認した業者から順に掲載しています。",
   alternates: { canonical: `${SITE_URL}/reviews/` },
@@ -88,7 +88,7 @@ export default function ReviewsPage() {
         <h2 className="rule-gold text-2xl text-ink mb-4">口コミの掲載状況</h2>
         <p className="max-w-3xl text-[0.92rem] leading-relaxed text-ink-soft mb-8">
           当サイトは架空の口コミを作成しないため、利用者の声そのものは掲載していません。代わりに、第三者サイト（ヒカカク！）に評点の掲載がある
-          {Object.keys(HIKAKAKU).length}社について、評点と件数を確認日つきで掲載します（当サイト確認日: {HIKAKAKU_CHECKED_AT}。おたからやのみ{HIKAKAKU.otakaraya.checkedAt}）。
+          {Object.keys(HIKAKAKU).length}社について、評点と件数を確認日つきで掲載します（当サイト確認日: {HIKAKAKU_CHECKED_AT}。おたからや・ギャラリーレアは{HIKAKAKU.otakaraya.checkedAt}）。
           残り{REVIEWS.length - Object.keys(HIKAKAKU).length}社は、掲載がない・口コミ0件・対象分野が違うなどの理由を各レビュー内に記載しています。
         </p>
         <div className="overflow-x-auto">
