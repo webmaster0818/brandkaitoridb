@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-06 時点で36ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-06 時点で40ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -477,6 +477,57 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     ],
     "topCat": "ショルダーバッグ",
     "topMax": "33,660円",
+    "fetchedAt": "2026年12月6日"
+  },
+  {
+    "slug": "vivienne-westwood",
+    "name": "ヴィヴィアンウエストウッド",
+    "cats": [
+      "バッグ",
+      "財布",
+      "ネックレス",
+      "リング"
+    ],
+    "topCat": "ネックレス",
+    "topMax": "324,500円",
+    "fetchedAt": "2026年12月6日"
+  },
+  {
+    "slug": "valentino",
+    "name": "ヴァレンティノ",
+    "cats": [
+      "バッグ",
+      "財布",
+      "スニーカー",
+      "パンプス"
+    ],
+    "topCat": "バッグ",
+    "topMax": "160,600円",
+    "fetchedAt": "2026年12月6日"
+  },
+  {
+    "slug": "armani",
+    "name": "アルマーニ",
+    "cats": [
+      "スーツ",
+      "ジャケット",
+      "腕時計",
+      "バッグ"
+    ],
+    "topCat": "ジャケット",
+    "topMax": "259,900円",
+    "fetchedAt": "2026年12月6日"
+  },
+  {
+    "slug": "zenith",
+    "name": "ゼニス",
+    "cats": [
+      "エルプリメロ",
+      "デファイ",
+      "クロノマスター"
+    ],
+    "topCat": "エルプリメロ",
+    "topMax": "1,097,800円",
     "fetchedAt": "2026年12月6日"
   }
 ];

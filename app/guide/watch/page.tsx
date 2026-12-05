@@ -34,6 +34,7 @@ const watchBrands = [
   { name: "ショパール", slug: "chopard", note: "ハッピーダイヤモンド・ミッレミリア・インペリアーレ" },
   { name: "フランクミュラー", slug: "franck-muller", note: "トノウカーベックス・ロングアイランド・ヴァンガード" },
   { name: "チュードル", slug: "tudor", note: "ブラックベイ・ペラゴス・レンジャー・ロイヤル・サブマリーナ" },
+  { name: "ゼニス", slug: "zenith", note: "エルプリメロ・デファイ・クロノマスター" },
 ];
 
 // 査定を左右する確認項目
