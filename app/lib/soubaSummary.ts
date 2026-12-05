@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-03 時点で31ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-06 時点で36ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -412,5 +412,71 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     "topCat": "アルハンブラ ネックレス",
     "topMax": "2,554,400円",
     "fetchedAt": "2026年12月3日"
+  },
+  {
+    "slug": "chrome-hearts",
+    "name": "クロムハーツ",
+    "cats": [
+      "リング",
+      "ネックレス",
+      "ブレスレット",
+      "ペンダント",
+      "財布"
+    ],
+    "topCat": "ネックレス",
+    "topMax": "1,998,000円",
+    "fetchedAt": "2026年12月6日"
+  },
+  {
+    "slug": "berluti",
+    "name": "ベルルッティ",
+    "cats": [
+      "財布",
+      "バッグ",
+      "靴",
+      "ベルト"
+    ],
+    "topCat": "バッグ",
+    "topMax": "839,300円",
+    "fetchedAt": "2026年12月6日"
+  },
+  {
+    "slug": "chloe",
+    "name": "クロエ",
+    "cats": [
+      "バッグ",
+      "財布",
+      "パディントン",
+      "マーシー"
+    ],
+    "topCat": "バッグ",
+    "topMax": "194,210円",
+    "fetchedAt": "2026年12月6日"
+  },
+  {
+    "slug": "givenchy",
+    "name": "ジバンシィ",
+    "cats": [
+      "バッグ",
+      "アンティゴナ",
+      "財布",
+      "スニーカー"
+    ],
+    "topCat": "バッグ",
+    "topMax": "159,890円",
+    "fetchedAt": "2026年12月6日"
+  },
+  {
+    "slug": "kate-spade",
+    "name": "ケイトスペード",
+    "cats": [
+      "バッグ",
+      "財布",
+      "ショルダーバッグ",
+      "トートバッグ"
+    ],
+    "topCat": "ショルダーバッグ",
+    "topMax": "33,660円",
+    "fetchedAt": "2026年12月6日"
   }
 ];
