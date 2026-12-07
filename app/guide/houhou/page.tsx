@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { REVIEWS } from "../../lib/reviews";
 import { SITE_URL } from "../../lib/site";
 import Breadcrumbs from "../../components/Breadcrumbs";
 
@@ -71,6 +72,36 @@ export default function HouhouPage() {
           <p className="mt-5 max-w-2xl text-[0.95rem] leading-loose text-ink-soft">
             ブランド品の買取方法は大きく「出張」「宅配」「店頭」の3つです。どれが優れているかではなく、品物の量・住んでいる場所・急ぎ具合によって向き不向きが決まります。ここでは一般的な仕組みと選び方を整理します。
           </p>
+        </div>
+      </section>
+
+      {/* 出張買取に対応している業者 */}
+      <section className="mx-auto max-w-6xl px-5 pt-14 md:pt-18">
+        <h2 className="rule-gold text-2xl text-ink mb-4">出張買取に対応している業者（当サイトで公式確認した{REVIEWS.length}社のうち）</h2>
+        <p className="max-w-3xl text-[0.9rem] leading-relaxed text-ink-soft mb-6">
+          当サイトの業者レビュー{REVIEWS.length}社のうち、公式サイトに出張買取の記載を確認できたのは{REVIEWS.filter((r) => r.methods.includes("出張")).length}社です。出張できる地域・費用の扱いは業者ごとに異なるため、各レビューの記載と公式サイトで確認してください。
+        </p>
+        <div className="overflow-x-auto">
+          <table className="table-lux min-w-[560px]">
+            <thead>
+              <tr>
+                <th>業者</th>
+                <th>公式で確認した買取方法</th>
+                <th>確認日</th>
+              </tr>
+            </thead>
+            <tbody>
+              {REVIEWS.filter((r) => r.methods.includes("出張")).map((r) => (
+                <tr key={r.slug}>
+                  <td className="font-bold text-ink">
+                    <a href={`/reviews/${r.slug}/`} className="underline">{r.name}</a>
+                  </td>
+                  <td>{["出張", "宅配", "店頭"].filter((m) => r.methods.includes(m)).join("・")}</td>
+                  <td>{r.confirmedAt}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </section>
 
