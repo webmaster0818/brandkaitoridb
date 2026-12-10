@@ -49,6 +49,8 @@ const paths = [
   "/souba/valentino/",
   "/souba/armani/",
   "/souba/zenith/",
+  "/souba/the-north-face/",
+  "/souba/supreme/",
   "/souba/kate-spade/",
   "/reviews/",
   "/reviews/brandoff/",
