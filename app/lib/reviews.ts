@@ -114,7 +114,7 @@ export const REVIEWS: Review[] = [
     confirmedAt: "2026年12月3日",
     affiliateUrl: null,
     affiliateHtml:
-      `<a href="https://t.felmat.net/fmcl?ak=S4961U.1.087760Q.B144038V" target="_blank" rel="nofollow noopener">高級ブランド専門買取店「ファーストクラス」申込み獲得プロモーション</a><img src="https://t.felmat.net/fmimp/S4961U.087760Q.B144038V" width="1" height="1" alt="" style="border:none;" />`,
+      `<a href="https://t.felmat.net/fmcl?ak=S4961U.1.087760Q.B144038V" target="_blank" rel="nofollow noopener">高級ブランド専門買取店「ファーストクラス」</a><img src="https://t.felmat.net/fmimp/S4961U.087760Q.B144038V" width="1" height="1" alt="" style="border:none;" />`,
   },
   {
     slug: "kaitori-daikichi",
@@ -331,7 +331,7 @@ export const REVIEWS: Review[] = [
     confirmedAt: "2026年11月19日",
     affiliateUrl: null,
     affiliateHtml:
-      `<a href="https://t.felmat.net/fmcl?ak=Z7191B.1.Z112406H.B144038V" target="_blank" rel="nofollow noopener">1客単価が高めで成約率も高い！ブランド古着買取【カインドオル】の宅配買取サイト</a><img src="https://t.felmat.net/fmimp/Z7191B.Z112406H.B144038V" width="1" height="1" alt="" style="border:none;" />`,
+      `<a href="https://t.felmat.net/fmcl?ak=Z7191B.1.Z112406H.B144038V" target="_blank" rel="nofollow noopener">ブランド古着買取【カインドオル】の宅配買取サイト</a><img src="https://t.felmat.net/fmimp/Z7191B.Z112406H.B144038V" width="1" height="1" alt="" style="border:none;" />`,
   },
   {
     slug: "manekiya",
