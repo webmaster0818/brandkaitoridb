@@ -19,6 +19,7 @@ export type Review = {
   checkBefore: string; // 査定前に確認しておきたい点(事実ベース)
   confirmedAt: string; // 確認日
   affiliateUrl: string | null; // felmat計測リンク(受領まで null = CTA非描画)
+  affiliateHtml?: string; // ASP提供の計測リンク(href・img・パラメータは改変しない。そのまま出力)
 };
 
 const AT = "2026年9月10日";
@@ -65,6 +66,8 @@ export const REVIEWS: Review[] = [
     checkBefore: "出張買取は東京都・埼玉県・神奈川県が中心で、お品物の内容や自宅の位置によっては伺えない場合があると公式に書かれています。出張を使う場合は、予約の際に対応できるかを確認してください。店頭に持ち込む場合、ヴィンテージ大阪心斎橋店は販売専門で買取はしていません。",
     confirmedAt: "2026年12月2日",
     affiliateUrl: null,
+    affiliateHtml:
+      `<a href="https://px.a8.net/svt/ejp?a8mat=4BIQI9+E2OM1M+5YEC+5YJRM" rel="nofollow">箱に詰めて送るだけ！ブランド服・高級品を高価買取【エコスタイル】</a> <img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4BIQI9+E2OM1M+5YEC+5YJRM" alt="">`,
   },
   {
     slug: "komehyo",
@@ -110,6 +113,8 @@ export const REVIEWS: Review[] = [
     checkBefore: "出張の出張料・査定料・キャンセル料は無料と明記されていますが、宅配買取でキャンセルした場合の返送料の負担は記載がありません。宅配で送る前に確認してください。店舗を持たないため、対面で持ち込みたい人には合いません。",
     confirmedAt: "2026年12月3日",
     affiliateUrl: null,
+    affiliateHtml:
+      `<a href="https://t.felmat.net/fmcl?ak=S4961U.1.087760Q.B144038V" target="_blank" rel="nofollow noopener">高級ブランド専門買取店「ファーストクラス」申込み獲得プロモーション</a><img src="https://t.felmat.net/fmimp/S4961U.087760Q.B144038V" width="1" height="1" alt="" style="border:none;" />`,
   },
   {
     slug: "kaitori-daikichi",
@@ -172,6 +177,8 @@ export const REVIEWS: Review[] = [
     checkBefore: "宅配の送料（着払い）と査定料は無料と案内されていますが、査定後に返却を希望した場合の返送料とキャンセル料は公式サイト上で確認できませんでした。申込み前に確認してください。大手と異なり小規模の事業所のため、高額品は相見積もりの1社として使うのが安全です。",
     confirmedAt: "2026年12月5日",
     affiliateUrl: null,
+    affiliateHtml:
+      `<a href="https://t.felmat.net/fmcl?ak=C11000K.1.D1526167.B144038V" target="_blank" rel="nofollow noopener">Librand（リブラン）　ブランド・ジュエリー買取　</a><img src="https://t.felmat.net/fmimp/C11000K.D1526167.B144038V" width="1" height="1" alt="" style="border:none;" />`,
   },
   {
     slug: "reclo",
@@ -323,6 +330,8 @@ export const REVIEWS: Review[] = [
     checkBefore: "フランチャイズ展開のため店舗ごとに買取の得意ジャンルが異なる場合があります。店頭持込みの際は最寄り店舗の取扱を事前に確認してください。2026年8月に通販サイト側の顧客情報漏えいを公表しています（買取サイトとは別のECサイトの事案）。過去に同社の通販を利用した人は、公式のお知らせ（2026年8月28日・9月2日）を確認してください。",
     confirmedAt: "2026年11月19日",
     affiliateUrl: null,
+    affiliateHtml:
+      `<a href="https://t.felmat.net/fmcl?ak=Z7191B.1.Z112406H.B144038V" target="_blank" rel="nofollow noopener">1客単価が高めで成約率も高い！ブランド古着買取【カインドオル】の宅配買取サイト</a><img src="https://t.felmat.net/fmimp/Z7191B.Z112406H.B144038V" width="1" height="1" alt="" style="border:none;" />`,
   },
   {
     slug: "manekiya",
@@ -343,6 +352,8 @@ export const REVIEWS: Review[] = [
     checkBefore: "宅配買取で成約しなかった場合は「一部送料お客様ご負担になる場合もございます」と注記があります（見積が1万円以下の場合の例も記載）。キャンセルの可能性がある場合は、返送費用の条件を申込み前に確認してください。",
     confirmedAt: "2026年12月8日",
     affiliateUrl: null,
+    affiliateHtml:
+      `<a href="https://t.felmat.net/fmcl?ak=M11243R.1.U154772M.B144038V" target="_blank" rel="nofollow noopener">ブランド買取なら「まねきや」</a><img src="https://t.felmat.net/fmimp/M11243R.U154772M.B144038V" width="1" height="1" alt="" style="border:none;" />`,
   },
   {
     slug: "nanboya",
@@ -385,6 +396,8 @@ export const REVIEWS: Review[] = [
     checkBefore: "出張買取は東京23区限定です。23区外の場合は宅配買取のみとなります。時計・ジュエリーも取扱にありますが、中心はレディース衣類のため、高額な時計・宝飾品は専門業者との相見積もりをおすすめします。",
     confirmedAt: "2026年12月9日",
     affiliateUrl: null,
+    affiliateHtml:
+      `<a href="https://px.a8.net/svt/ejp?a8mat=4BIQI9+E3A1NE+5FPA+5YJRM" rel="nofollow">レディースのブランド古着・洋服の宅配買取【RIBLA】</a> <img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BIQI9+E3A1NE+5FPA+5YJRM" alt="">`,
   },
   {
     slug: "the-gold",

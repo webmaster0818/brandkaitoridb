@@ -286,6 +286,24 @@ export default async function ReviewDetailPage({
         </div>
       </section>
 
+      {/* 申し込み導線（ASP提供コードを改変せずそのまま出力・2026-12-14設置） */}
+      {r.affiliateHtml && (
+        <section className="mx-auto max-w-6xl px-5 py-14 md:py-18">
+          <div className="max-w-3xl rounded-lg border border-line bg-ivory p-6">
+            <p className="text-[0.78rem] font-bold text-muted mb-2">PR</p>
+            <p className="text-[0.92rem] leading-relaxed text-ink mb-4">
+              {r.name}の買取は公式サイトから申し込めます。このページに載せた買取方法・手数料・取扱ジャンルは、
+              当サイトが公式サイトで確認した{r.confirmedAt}時点の内容です。条件やキャンペーンは変わりますので、
+              申し込みの前に公式サイトで最新の内容をご確認ください。
+            </p>
+            <div
+              className="text-[0.95rem] font-bold [&_a]:text-gold [&_a]:underline"
+              dangerouslySetInnerHTML={{ __html: r.affiliateHtml }}
+            />
+          </div>
+        </section>
+      )}
+
       {/* CTA(felmat計測リンク受領後のみ描画) */}
       {r.affiliateUrl && (
         <section className="mx-auto max-w-6xl px-5 py-14 md:py-18">
