@@ -20,6 +20,7 @@ export type Review = {
   confirmedAt: string; // 確認日
   affiliateUrl: string | null; // felmat計測リンク(受領まで null = CTA非描画)
   affiliateHtml?: string; // ASP提供の計測リンク(href・img・パラメータは改変しない。そのまま出力)
+  affiliateNote?: string; // 申し込み導線の説明文(案件が店頭予約など特定の買取方法に限られるとき。未指定なら共通文)
 };
 
 const AT = "2026年9月10日";
@@ -89,6 +90,10 @@ export const REVIEWS: Review[] = [
     checkBefore: "店頭買取205ヶ所には形態の異なる店舗が含まれます。持ち込みたい品のジャンルを最寄り店舗が扱っているか、来店前に公式サイトの店舗ページで確認しておくとスムーズです。",
     confirmedAt: "2026年12月1日",
     affiliateUrl: null,
+    affiliateNote:
+      "コメ兵の店頭買取は公式サイトから来店予約ができます（宅配・出張の申し込み窓口とは別です）。このページに載せた手数料・取扱ジャンル・店舗数は、当サイトが公式サイトで確認した2026年12月1日時点の内容です。店舗ごとに扱うジャンルが異なるため、予約の前に最寄り店舗の取扱品目を公式サイトでご確認ください。",
+    affiliateHtml:
+      `<a href="https://t.felmat.net/fmcl?ak=X11176P.1.N154208O.B144038V" target="_blank" rel="nofollow noopener">コメ兵（KOMEHYO）の店頭買取を予約する</a><img src="https://t.felmat.net/fmimp/X11176P.N154208O.B144038V" width="1" height="1" alt="" style="border:none;" />`,
   },
   {
     slug: "first-class",
@@ -309,6 +314,8 @@ export const REVIEWS: Review[] = [
     checkBefore: "実店舗がなく対面査定はできません。高額ブランド品を1点だけ売る場合は、ブランド専門業者との相見積もりで査定額を比べることをおすすめします。",
     confirmedAt: "2026年12月7日",
     affiliateUrl: null,
+    affiliateHtml:
+      `<a href="https://t.felmat.net/fmcl?ak=Q10706V.1.B149861F.B144038V" target="_blank" rel="nofollow noopener">ネットオフのブランド服 宅配買取に申し込む</a><img src="https://t.felmat.net/fmimp/Q10706V.B149861F.B144038V" width="1" height="1" alt="" style="border:none;" />`,
   },
   {
     slug: "kindal",
