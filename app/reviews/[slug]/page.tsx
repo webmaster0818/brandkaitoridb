@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SITE_URL } from "../../lib/site";
 import { REVIEWS } from "../../lib/reviews";
-import { HIKAKAKU, HIKAKAKU_NONE, HIKAKAKU_CHECKED_AT } from "../../lib/hikakaku";
+import { HIKAKAKU, HIKAKAKU_NONE, HIKAKAKU_CHECKED_AT, OFFICIAL_VOICES } from "../../lib/hikakaku";
 import Breadcrumbs from "../../components/Breadcrumbs";
 
 export function generateStaticParams() {
@@ -257,6 +257,16 @@ export default async function ReviewDetailPage({
                 "第三者サイトに評点の掲載を確認できませんでした。"}
               {" "}
               当サイトは出典のない口コミや、年代・地域を差し替えた体験談を作成しません。このページでは、公式サイトで一次確認できた買取方法・手数料・古物商許可などの事実のみを、確認日つきで掲載しています（確認日: {r.confirmedAt}）。
+            </p>
+          )}
+          {OFFICIAL_VOICES[r.slug] && (
+            <p className="mt-5 text-[0.9rem] leading-relaxed text-ink-soft">
+              公式サイトの口コミ：
+              <a href={OFFICIAL_VOICES[r.slug].url} target="_blank" rel="noopener noreferrer">
+                {OFFICIAL_VOICES[r.slug].label}
+              </a>
+              。{OFFICIAL_VOICES[r.slug].note}
+              （確認日: {OFFICIAL_VOICES[r.slug].checkedAt}）
             </p>
           )}
         </div>

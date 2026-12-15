@@ -54,3 +54,20 @@ export const HIKAKAKU_NONE: Record<string, string> = {
   ecoring:
     "ヒカカク！に「エコリング」のページはありますが、運営会社と古物商許可番号がいずれも未記載で、記載の住所（姫路市飾磨区）も当ページの会社の本社所在地と異なるため、同一の会社であることを確認できませんでした。評点は掲載していません（2026年12月3日確認）。",
 };
+
+/** 公式サイト上の「お客様の声」「口コミ」ページ（公式が選んで載せたもの。2026-12-15 追加） */
+export type OfficialVoice = { url: string; label: string; note: string; checkedAt: string };
+export const OFFICIAL_VOICES: Record<string, OfficialVoice> = {
+  manekiya: {
+    url: "https://manekiya.com/voice",
+    label: "まねきや公式「お客様の声」",
+    note: "利用者の声が9件掲載されています（買取品目はバッグ・古銭・貴金属・金インゴットなど）。公式が選んで載せたものなので良い評価が中心になります。",
+    checkedAt: "2026年12月15日",
+  },
+  ecostyle: {
+    url: "https://www.style-eco.com/review/",
+    label: "エコスタイル公式「口コミ・評判」",
+    note: "公式の説明では「Googleレビューの口コミを掲載」しており、店舗別（銀座本店・新宿店ほか9店舗）の口コミに分かれています。公式は「最新のものを表示」と説明しています。",
+    checkedAt: "2026年12月15日",
+  },
+};
