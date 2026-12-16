@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import { SITE_URL } from "../../lib/site";
 import GuideShell from "../../components/GuideShell";
 import DealerPolicyTable from "../../components/DealerPolicyTable";
+import { DEALER_POLICIES } from "../../lib/dealerPolicies";
+
+const kindal = DEALER_POLICIES.find((d) => d.slug === "kindal");
+const kindalItems = kindal ? (kindal.notAccepted.quote ?? "").split("/").map((t) => t.trim()).filter(Boolean) : [];
 
 export const metadata: Metadata = {
   title: "ブランド品の買取不可になるものは？買取業者18社の公式記載を照合",
@@ -91,6 +95,17 @@ export default function NotAcceptedGuidePage() {
             規約に「当社の買取基準に該当しない商品」「状態や当社規定によりお取扱いできない場合」といった包括的な条項を置く業者が多く、具体的な不可品目を一覧化している業者（ティファナ・ブランドゥール・カインドオルなど）は少数です。具体例がない業者は、申込み前に問い合わせるのが確実です。
           </p>
         </div>
+        {kindal && kindalItems.length > 0 && (
+          <div id="kindal" className="note-box mt-6 max-w-3xl">
+            <p className="font-bold text-ink mb-1">例：カインドオルの買取できないもの（公式「{kindal.notAccepted.source}」の記載）</p>
+            <ul className="list-disc pl-5 text-[0.88rem] leading-relaxed">
+              {kindalItems.map((t) => (
+                <li key={t}>{t}</li>
+              ))}
+            </ul>
+            <p className="mt-2 text-[0.8rem] text-ink-soft">当サイトの確認日：{kindal.confirmedAt}。最新の条件は申し込み前に公式サイトでご確認ください。詳しくは<a href="/reviews/kindal/" className="underline">カインドオルの検証レビュー</a>へ。</p>
+          </div>
+        )}
       </section>
 
       <section className="bg-ivory-deep border-y border-line">
