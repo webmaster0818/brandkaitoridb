@@ -78,6 +78,8 @@ const paths = [
   "/guide/",
   "/guide/houhou/",
   "/guide/cooling-off/",
+  "/guide/shichiya/",
+  "/guide/honnin-kakunin/",
   "/guide/watch/",
   "/guide/bag/",
   "/guide/wallet/",
