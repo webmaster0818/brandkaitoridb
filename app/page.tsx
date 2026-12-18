@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_URL, SITE_NAME, SITE_TAGLINE } from "./lib/site";
+import { REVIEWS } from "./lib/reviews";
 
 export const metadata: Metadata = {
   title: `${SITE_NAME}｜${SITE_TAGLINE}`,
@@ -38,6 +39,20 @@ const flow = [
   { step: "03", title: "複数査定で決める", body: "1社即決を避け、相見積もりで納得できる条件の業者に売る。" },
 ];
 
+// 査定・買取方法ごとの対応社数（業者レビューのデータから算出）
+const methodRows = [
+  { name: "宅配", how: "品物を送って査定を受ける" },
+  { name: "出張", how: "自宅などに来てもらって査定を受ける" },
+  { name: "店頭", how: "店舗に持ち込んで査定を受ける" },
+].map((m) => ({ ...m, count: REVIEWS.filter((r) => r.methods.includes(m.name)).length }));
+
+const beforeAppraisal = [
+  { label: "箱・保証書がない", body: "付属品がない品を受け付けるかどうかの公式記載", href: "/guide/no-box/", cta: "箱なし・付属品なしで売る" },
+  { label: "傷や使用感がある", body: "状態の悪い品の受付と、減額されやすい箇所", href: "/guide/damaged/", cta: "傷・使用感のある品を売る" },
+  { label: "売れる品か分からない", body: "買取不可とされている品の一覧", href: "/guide/not-accepted/", cta: "買取不可になるもの" },
+  { label: "必要な書類を知りたい", body: "店頭と宅配での本人確認の方法", href: "/guide/honnin-kakunin/", cta: "買取の本人確認書類" },
+];
+
 export default function Home() {
   return (
     <main>
@@ -70,6 +85,48 @@ export default function Home() {
               <h3 className="text-lg text-ink mb-3">{p.title}</h3>
               <p className="text-[0.88rem] leading-relaxed text-ink-soft mb-5">{p.body}</p>
               <span className="text-[0.82rem] font-bold text-gold">{p.cta} →</span>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      {/* 査定を受ける前に */}
+      <section className="mx-auto max-w-6xl px-5 pb-16 md:pb-20">
+        <h2 className="rule-gold text-2xl text-ink mb-6">ブランド品の査定を受ける方法と、事前に確認すること</h2>
+        <p className="max-w-3xl text-[0.92rem] leading-loose text-ink-soft mb-8">
+          ブランド品の査定は、宅配・出張・店頭のいずれかで受けられます。当サイトが公式サイトで確認した買取業者{REVIEWS.length}社について、それぞれの対応社数をまとめました。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full min-w-[480px] text-[0.88rem] border border-line bg-white">
+            <thead className="bg-ivory-deep text-ink">
+              <tr>
+                <th className="p-3 text-left">査定の方法</th>
+                <th className="p-3 text-left">受け方</th>
+                <th className="p-3 text-left">対応する業者（{REVIEWS.length}社中）</th>
+              </tr>
+            </thead>
+            <tbody className="text-ink-soft">
+              {methodRows.map((m) => (
+                <tr key={m.name} className="border-t border-line">
+                  <th className="p-3 text-left text-ink font-bold">{m.name}</th>
+                  <td className="p-3">{m.how}</td>
+                  <td className="p-3">{m.count}社</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[0.82rem] leading-relaxed text-ink-soft mb-10">
+          対応社数は、公式サイトに買取方法の記載があるものだけを数えています。受付を一時停止している業者も含むため、申し込みの前に各業者のレビューをご確認ください。業者ごとの内訳は
+          <a href="/ranking/" className="text-gold font-bold underline">買取業者{REVIEWS.length}社の比較表</a>、3つの方法の違いは
+          <a href="/guide/houhou/" className="text-gold font-bold underline">出張・宅配・店頭買取の違い</a>に掲載しています。
+        </p>
+        <div className="grid gap-4 md:grid-cols-2">
+          {beforeAppraisal.map((b) => (
+            <a key={b.href} href={b.href} className="card-lux p-5 block">
+              <h3 className="text-base text-ink mb-2">{b.label}</h3>
+              <p className="text-[0.86rem] leading-relaxed text-ink-soft mb-3">{b.body}</p>
+              <span className="text-[0.82rem] font-bold text-gold">{b.cta} →</span>
             </a>
           ))}
         </div>
