@@ -18,6 +18,8 @@ export type HikakakuEntry = {
   count: number;
   /** 共通の確認日と違う日に確認した社だけ書く */
   checkedAt?: string;
+  /** 評点の読み方で補足が必要な社だけ書く */
+  note?: string;
 };
 
 export const HIKAKAKU: Record<string, HikakakuEntry> = {
@@ -34,6 +36,22 @@ export const HIKAKAKU: Record<string, HikakakuEntry> = {
   "the-gold": { listing: "ザ・ゴールド（THE GOLD）", id: "1102", score: "2.33", count: 87 },
   otakaraya: { listing: "おたからや", id: "116", score: "4.72", count: 29457, checkedAt: "2026年12月3日" },
   galleryrare: { listing: "ギャラリーレア", id: "288", score: "2.41", count: 27, checkedAt: "2026年12月3日" },
+  urucoco: {
+    listing: "うるココ",
+    id: "23988",
+    score: "4.42",
+    count: 366,
+    checkedAt: "2026年12月19日",
+    note: "ページに記載の古物商許可番号が当ページの会社と一致します。口コミには冷蔵庫など家電の買取に対するものも含まれ、ブランド品だけの評価ではありません。",
+  },
+  fukuuro: {
+    listing: "フクウロ",
+    id: "258",
+    score: "2.50",
+    count: 295,
+    checkedAt: "2026年12月19日",
+    note: "ページに記載の古物商許可番号が当ページの会社と一致します。確認時点で先頭に表示されていた口コミの日付は2025年3月でした。",
+  },
 };
 
 /** 評点を載せない社と、その理由（読者に理由まで見せる） */

@@ -5,7 +5,7 @@ import { HIKAKAKU, HIKAKAKU_CHECKED_AT } from "../lib/hikakaku";
 import Breadcrumbs from "../components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "買取業者22社の検証レビュー一覧｜公式情報で確認した項目",
+  title: "買取業者24社の検証レビュー一覧｜公式情報で確認した項目",
   description:
     "ブランド買取業者のレビューを、公式サイトで確認した事実を確認日とともに公開するハブページ。買取方法・手数料・古物商許可を一次確認した業者から順に掲載しています。",
   alternates: { canonical: `${SITE_URL}/reviews/` },
