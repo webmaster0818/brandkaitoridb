@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE_URL, SITE_NAME, SITE_TAGLINE } from "./lib/site";
 import { REVIEWS } from "./lib/reviews";
+import { SOUBA_SUMMARY } from "./lib/soubaSummary";
 
 export const metadata: Metadata = {
   title: `${SITE_NAME}｜${SITE_TAGLINE}`,
@@ -53,6 +54,12 @@ const beforeAppraisal = [
   { label: "必要な書類を知りたい", body: "店頭と宅配での本人確認の方法", href: "/guide/honnin-kakunin/", cta: "買取の本人確認書類" },
 ];
 
+// トップで案内するブランド（値は /souba/ の一覧表と同じデータから描画）
+const featuredSouba = [
+  "grand-seiko", "balenciaga", "chopard", "bvlgari", "tag-heuer", "iwc",
+  "franck-muller", "zenith", "chrome-hearts", "berluti", "vivienne-westwood", "louis-vuitton",
+].flatMap((slug) => SOUBA_SUMMARY.filter((s) => s.slug === slug));
+
 export default function Home() {
   return (
     <main>
@@ -88,6 +95,42 @@ export default function Home() {
             </a>
           ))}
         </div>
+      </section>
+
+      {/* ブランド別の実売相場 */}
+      <section className="mx-auto max-w-6xl px-5 pb-16 md:pb-20">
+        <h2 className="rule-gold text-2xl text-ink mb-6">ブランド別の買取相場の目安（落札実績）</h2>
+        <p className="max-w-3xl text-[0.92rem] leading-loose text-ink-soft mb-8">
+          公開オークションで成立した落札価格を、ブランドごとに品目別で集計しています。下の表は主なブランドの単品での最高落札価格です。平均価格と件数は各ブランドのページに掲載しています。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full min-w-[560px] text-[0.88rem] border border-line bg-white">
+            <thead className="bg-ivory-deep text-ink">
+              <tr>
+                <th className="p-3 text-left">ブランド</th>
+                <th className="p-3 text-left">単品の最高落札価格</th>
+                <th className="p-3 text-left">品目</th>
+                <th className="p-3 text-left">取得日</th>
+              </tr>
+            </thead>
+            <tbody className="text-ink-soft">
+              {featuredSouba.map((s) => (
+                <tr key={s.slug} className="border-t border-line">
+                  <th className="p-3 text-left font-bold">
+                    <a href={`/souba/${s.slug}/`} className="text-gold underline">{s.name}の買取相場</a>
+                  </th>
+                  <td className="p-3">{s.topMax}</td>
+                  <td className="p-3">{s.topCat}</td>
+                  <td className="p-3">{s.fetchedAt}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[0.82rem] leading-relaxed text-ink-soft">
+          落札価格は買取業者の査定額ではなく、査定額は一般にこれより低くなります。ほかのブランドは
+          <a href="/souba/" className="text-gold font-bold underline">{SOUBA_SUMMARY.length}ブランドの相場一覧</a>でご確認ください。
+        </p>
       </section>
 
       {/* 査定を受ける前に */}
