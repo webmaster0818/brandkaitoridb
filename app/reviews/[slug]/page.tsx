@@ -357,6 +357,7 @@ export default async function ReviewDetailPage({
           </p>
           <div className="flex flex-wrap gap-4">
             <a href="/souba/" className="btn-gold">実売相場データを見る</a>
+            {r.relatedGuide && <a href={r.relatedGuide.href} className="btn-line">{r.relatedGuide.label}</a>}
             <a href="/reviews/" className="btn-line">業者レビュー一覧へ戻る</a>
             <a href="/verification-policy/" className="btn-line">検証ポリシー</a>
           </div>
