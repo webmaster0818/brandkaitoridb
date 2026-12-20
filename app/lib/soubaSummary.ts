@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-21 時点で44ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-21 時点で49ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -580,6 +580,74 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     ],
     "topCat": "トパーズ",
     "topMax": "558,000円",
+    "fetchedAt": "2026年12月21日"
+  },
+  {
+    "slug": "ralph-lauren",
+    "name": "ラルフローレン",
+    "cats": [
+      "ポロベア",
+      "RRL デニムジャケット",
+      "ニット",
+      "ジャケット",
+      "ポロシャツ"
+    ],
+    "topCat": "ジャケット",
+    "topMax": "353,000円",
+    "fetchedAt": "2026年12月21日"
+  },
+  {
+    "slug": "ray-ban",
+    "name": "レイバン",
+    "cats": [
+      "ウェイファーラー",
+      "アビエーター",
+      "クラブマスター",
+      "ラウンドメタル",
+      "ボシュロム（B＆L）製"
+    ],
+    "topCat": "アビエーター",
+    "topMax": "344,300円",
+    "fetchedAt": "2026年12月21日"
+  },
+  {
+    "slug": "comme-des-garcons",
+    "name": "コムデギャルソン",
+    "cats": [
+      "オム プリュス",
+      "ジュンヤ ワタナベのジャケット",
+      "ジャケット",
+      "プレイ",
+      "財布"
+    ],
+    "topCat": "オム プリュス",
+    "topMax": "653,000円",
+    "fetchedAt": "2026年12月21日"
+  },
+  {
+    "slug": "margiela",
+    "name": "メゾンマルジェラ",
+    "cats": [
+      "5AC（バッグ）",
+      "ジャケット",
+      "ニット",
+      "財布"
+    ],
+    "topCat": "ジャケット",
+    "topMax": "551,364円",
+    "fetchedAt": "2026年12月21日"
+  },
+  {
+    "slug": "foxey",
+    "name": "フォクシー",
+    "cats": [
+      "ワンピース",
+      "コート",
+      "ジャケット",
+      "スカート"
+    ],
+    "topCat": "コート",
+    "topMax": "1,003,000円",
     "fetchedAt": "2026年12月21日"
   }
 ];
