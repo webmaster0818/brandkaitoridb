@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-11 時点で42ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-21 時点で44ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -554,5 +554,32 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     "topCat": "パーカー",
     "topMax": "329,670円",
     "fetchedAt": "2026年12月11日"
+  },
+  {
+    "slug": "canada-goose",
+    "name": "カナダグース",
+    "cats": [
+      "ジャスパー",
+      "マクミラン",
+      "エクスペディション",
+      "ダウンベスト"
+    ],
+    "topCat": "ジャスパー",
+    "topMax": "161,000円",
+    "fetchedAt": "2026年12月21日"
+  },
+  {
+    "slug": "rimowa",
+    "name": "リモワ",
+    "cats": [
+      "トパーズ",
+      "エッセンシャル",
+      "クラシックフライト",
+      "サルサ",
+      "サルサエアー"
+    ],
+    "topCat": "トパーズ",
+    "topMax": "558,000円",
+    "fetchedAt": "2026年12月21日"
   }
 ];
