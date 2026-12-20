@@ -90,6 +90,17 @@ export default async function ReviewDetailPage({
           <p className="mt-5 max-w-2xl text-[0.95rem] leading-loose text-ink-soft">
             このページの情報は、{r.name}の公式サイトを当サイトが直接確認して整理したものです（確認日: {r.confirmedAt}）。伝聞や口コミサイトからの引用はしていません。確認できなかった項目は「確認できなかったこと」として記載します。
           </p>
+          {r.quickAnswer && (
+            <div className="mt-8 max-w-3xl border border-line bg-ivory-deep px-5 py-4">
+              <p className="font-bold text-ink mb-2">{r.name}の買取の要点（公式サイトの記載）</p>
+              <ul className="list-disc pl-5 space-y-1 text-[0.9rem] leading-relaxed text-ink-soft">
+                {r.quickAnswer.map((x) => (
+                  <li key={x}>{x}</li>
+                ))}
+              </ul>
+              <p className="mt-2 text-[0.8rem] text-muted">{r.confirmedAt}に当サイトが確認した内容です。条件の詳細は下の各項目をご覧ください。</p>
+            </div>
+          )}
         </div>
       </section>
 
