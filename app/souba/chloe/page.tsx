@@ -77,11 +77,22 @@ export default function ChloeSoubaPage() {
           />
           <p className="eyebrow mt-8 mb-4">MARKET DATA — CHLOE</p>
           <h1 className="text-3xl md:text-4xl leading-snug text-ink">
-            クロエの実売相場データ
+            クロエの買取相場の目安（実売データ）
           </h1>
           <p className="mt-5 max-w-2xl text-[0.95rem] leading-loose text-ink-soft">
             業者の広告に載る「参考買取価格」ではなく、オークションで売買が成立した価格だけを集計しました。クロエは、モデル名で集計したパディントンの平均が最も高く、バッグ全体の約2.4倍でした。査定に出す前の「相場の物差し」としてお使いください。
           </p>
+          <div className="mt-8 max-w-3xl border border-line bg-ivory-deep px-5 py-4">
+            <p className="font-bold text-ink mb-2">クロエの買取相場の目安（要点）</p>
+            <ul className="space-y-1 text-[0.9rem] leading-relaxed text-ink-soft">
+              {rows.map((r) => (
+                <li key={r.category}>
+                  {r.category}：平均落札価格 {r.avg}／{r.max === "—" ? "単品の最高は確認できず" : `単品の最高 ${r.max}`}・{r.count}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-2 text-[0.8rem] text-muted">下の表と同じ数値です（出典・取得日は表の注記を参照）。品目の行は集計が重なる出品を含みます。買取査定額は実売より低くなるのが一般的です。</p>
+          </div>
           <div className="note-box mt-8 max-w-3xl">
             <p className="font-bold text-ink mb-1">実売価格は買取査定額とは異なります</p>
             <p>
