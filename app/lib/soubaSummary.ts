@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-21 時点で49ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-22 時点で53ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -649,5 +649,60 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     "topCat": "コート",
     "topMax": "1,003,000円",
     "fetchedAt": "2026年12月21日"
+  },
+  {
+    "slug": "arcteryx",
+    "name": "アークテリクス",
+    "cats": [
+      "ベータ",
+      "アルファ",
+      "アトム",
+      "ヴェイランス",
+      "マンティス（バックパック）",
+      "アロー22（バックパック）"
+    ],
+    "topCat": "アルファ",
+    "topMax": "243,000円",
+    "fetchedAt": "2026年12月21日"
+  },
+  {
+    "slug": "yohji-yamamoto",
+    "name": "ヨウジヤマモト",
+    "cats": [
+      "ジャケット",
+      "コート",
+      "パンツ",
+      "シャツ",
+      "ワイズ（Y's）"
+    ],
+    "topCat": "ジャケット",
+    "topMax": "1,541,100円",
+    "fetchedAt": "2026年12月22日"
+  },
+  {
+    "slug": "hysteric-glamour",
+    "name": "ヒステリックグラマー",
+    "cats": [
+      "Tシャツ",
+      "デニム",
+      "ジャケット",
+      "パーカー"
+    ],
+    "topCat": "ジャケット",
+    "topMax": "165,660円",
+    "fetchedAt": "2026年12月22日"
+  },
+  {
+    "slug": "alden",
+    "name": "オールデン",
+    "cats": [
+      "コードバン",
+      "ローファー",
+      "Vチップ",
+      "チャッカブーツ"
+    ],
+    "topCat": "コードバン",
+    "topMax": "287,990円",
+    "fetchedAt": "2026年12月22日"
   }
 ];
