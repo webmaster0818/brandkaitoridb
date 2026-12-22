@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-23 時点で63ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-23 時点で68ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -833,6 +833,72 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     ],
     "topCat": "ジャケット",
     "topMax": "580,000円",
+    "fetchedAt": "2026年12月23日"
+  },
+  {
+    "slug": "mina-perhonen",
+    "name": "ミナペルホネン",
+    "cats": [
+      "コート",
+      "ワンピース",
+      "スカート",
+      "バッグ"
+    ],
+    "topCat": "コート",
+    "topMax": "453,799円",
+    "fetchedAt": "2026年12月23日"
+  },
+  {
+    "slug": "valextra",
+    "name": "ヴァレクストラ",
+    "cats": [
+      "バッグ",
+      "財布全体",
+      "長財布"
+    ],
+    "topCat": "バッグ",
+    "topMax": "439,780円",
+    "fetchedAt": "2026年12月23日"
+  },
+  {
+    "slug": "jimmy-choo",
+    "name": "ジミーチュウ",
+    "cats": [
+      "バッグ",
+      "ブーツ",
+      "スニーカー",
+      "財布",
+      "パンプス"
+    ],
+    "topCat": "バッグ",
+    "topMax": "79,200円",
+    "fetchedAt": "2026年12月23日"
+  },
+  {
+    "slug": "jil-sander",
+    "name": "ジルサンダー",
+    "cats": [
+      "バッグ",
+      "コート",
+      "ジャケット",
+      "ニット",
+      "シャツ"
+    ],
+    "topCat": "バッグ",
+    "topMax": "228,250円",
+    "fetchedAt": "2026年12月23日"
+  },
+  {
+    "slug": "miu-miu",
+    "name": "ミュウミュウ",
+    "cats": [
+      "バッグ全体",
+      "マテラッセ",
+      "サングラス",
+      "パンプス"
+    ],
+    "topCat": "バッグ全体",
+    "topMax": "290,000円",
     "fetchedAt": "2026年12月23日"
   }
 ];
