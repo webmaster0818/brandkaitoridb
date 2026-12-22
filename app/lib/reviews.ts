@@ -118,7 +118,7 @@ export const REVIEWS: Review[] = [
     unconfirmed: ["宅配買取でキャンセルした場合の返送料の負担", "設立年（会社概要に記載なし）"],
     fitFor: "高級ブランドに特化し、訪問営業をしない事前予約制を明記しているため、1都3県でエルメス・シャネルなどの高額品を自宅でじっくり査定してほしい人に向いています。",
     checkBefore: "出張の出張料・査定料・キャンセル料は無料と明記されていますが、宅配買取でキャンセルした場合の返送料の負担は記載がありません。宅配で送る前に確認してください。店舗を持たないため、対面で持ち込みたい人には合いません。",
-    confirmedAt: "2026年12月3日",
+    confirmedAt: "2026年12月22日",
     affiliateUrl: null,
     affiliateHtml:
       `<a href="https://t.felmat.net/fmcl?ak=S4961U.1.087760Q.B144038V" target="_blank" rel="nofollow noopener">高級ブランド専門買取店「ファーストクラス」</a><img src="https://t.felmat.net/fmimp/S4961U.087760Q.B144038V" width="1" height="1" alt="" style="border:none;" />`,
