@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-22 時点で58ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-23 時点で63ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -768,5 +768,71 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     "topCat": "ジャケット",
     "topMax": "64,000円",
     "fetchedAt": "2026年12月22日"
+  },
+  {
+    "slug": "abercrombie",
+    "name": "アバクロ",
+    "cats": [
+      "パーカー",
+      "ジャケット",
+      "ダウン",
+      "ニット"
+    ],
+    "topCat": "ジャケット",
+    "topMax": "50,000円",
+    "fetchedAt": "2026年12月23日"
+  },
+  {
+    "slug": "leonard",
+    "name": "レオナール",
+    "cats": [
+      "ワンピース",
+      "カーディガン",
+      "ブラウス",
+      "ジャケット",
+      "カットソー"
+    ],
+    "topCat": "ワンピース",
+    "topMax": "150,000円",
+    "fetchedAt": "2026年12月23日"
+  },
+  {
+    "slug": "max-mara",
+    "name": "マックスマーラ",
+    "cats": [
+      "コート",
+      "ダウン",
+      "ジャケット",
+      "ニット",
+      "ワンピース"
+    ],
+    "topCat": "コート",
+    "topMax": "300,000円",
+    "fetchedAt": "2026年12月23日"
+  },
+  {
+    "slug": "stella-mccartney",
+    "name": "ステラマッカートニー",
+    "cats": [
+      "ファラベラ",
+      "バッグ全体",
+      "スニーカー"
+    ],
+    "topCat": "バッグ全体",
+    "topMax": "74,000円",
+    "fetchedAt": "2026年12月23日"
+  },
+  {
+    "slug": "stussy",
+    "name": "ステューシー",
+    "cats": [
+      "ジャケット",
+      "Tシャツ",
+      "パーカー",
+      "キャップ"
+    ],
+    "topCat": "ジャケット",
+    "topMax": "580,000円",
+    "fetchedAt": "2026年12月23日"
   }
 ];
