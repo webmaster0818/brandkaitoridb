@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_URL } from "../../lib/site";
+import { REVIEWS } from "../../lib/reviews";
 import Breadcrumbs from "../../components/Breadcrumbs";
 
 export const metadata: Metadata = {
@@ -61,6 +62,17 @@ const rows = [
     "maxNote": "1980年代 ハンドメイド アーマーリング（単品出品）。落札日2026年11月21日"
   }
 ];
+
+// 宅配買取の対応業者（reviews.ts の公式確認済みデータから抽出）
+// 宅配を一時停止中・買取サイトがメンテナンス中の業者は除く。再開を確認したら外す
+const TAKUHAI_PAUSED = ["tifana", "reclo"];
+const takuhai = REVIEWS.filter(
+  (r) =>
+    r.methods.includes("宅配") &&
+    !TAKUHAI_PAUSED.includes(r.slug) &&
+    r.genres.some((g) => /服|衣料|衣類|アパレル|古着/.test(g)) &&
+    r.genres.some((g) => /アクセサリー|ジュエリー|宝飾/.test(g))
+);
 
 export default function VivienneWestwoodSoubaPage() {
   return (
@@ -198,6 +210,44 @@ export default function VivienneWestwoodSoubaPage() {
           <a href="/ranking/" className="btn-gold">買取業者の一覧比較表を見る</a>
           <a href="/ranking/" className="btn-line">買取業者の比較を見る</a>
         </div>
+      </section>
+
+      {/* 宅配買取に対応している業者 */}
+      <section id="takuhai" className="mx-auto max-w-6xl px-5 pb-14 md:pb-18">
+        <h2 className="rule-gold text-2xl text-ink mb-4">ヴィヴィアン・ウエストウッドを宅配買取で売るときの業者選び</h2>
+        <p className="max-w-3xl text-[0.92rem] leading-loose text-ink-soft mb-6">
+          当サイトの業者レビュー{REVIEWS.length}社のうち、公式サイトで宅配買取の案内があり、洋服とアクセサリー・ジュエリーの両方を取扱ジャンルに挙げているのは次の{takuhai.length}社です（宅配を一時停止している業者などは除いています）。バッグ・財布・アクセサリー・洋服を1箱にまとめて送りたいときの候補になります。
+        </p>
+        <div className="overflow-x-auto">
+          <table className="table-lux min-w-[640px]">
+            <thead>
+              <tr>
+                <th>業者</th>
+                <th>対応する買取方法</th>
+                <th>主な取扱ジャンル（公式の記載）</th>
+                <th>公式の確認日</th>
+              </tr>
+            </thead>
+            <tbody>
+              {takuhai.map((r) => (
+                <tr key={r.slug}>
+                  <td className="font-bold">
+                    <a href={`/reviews/${r.slug}/`} className="text-gold underline underline-offset-2">{r.name}</a>
+                  </td>
+                  <td>{["宅配", "出張", "店頭"].filter((m) => r.methods.includes(m)).join("・")}</td>
+                  <td>{r.genres.join("、")}</td>
+                  <td className="whitespace-nowrap">{r.confirmedAt}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-4 max-w-3xl text-[0.85rem] leading-relaxed text-muted">
+          ※取扱ジャンルでの抽出です。各社がヴィヴィアン・ウエストウッドを買取対象にしているかは、当サイトでは1社ずつ確認していません。申し込み前に公式サイトの取扱ブランドをご確認ください。
+        </p>
+        <p className="mt-4 max-w-3xl text-[0.92rem] leading-loose text-ink-soft">
+          送料・査定料・返送料の扱いは業者によって例外があります。金額に納得できず返送を頼む場合の送料は、各業者のレビューで確認してから送ってください。宅配・出張・店頭の違いは<a href="/guide/houhou/" className="underline decoration-gold/40 underline-offset-4 hover:text-gold transition-colors">買取方法の比較ガイド</a>にまとめています。
+        </p>
       </section>
 
       {/* 同時期に公開したブランド */}
