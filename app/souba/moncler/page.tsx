@@ -202,6 +202,9 @@ export default function MonclerSoubaPage() {
           <p>
             そのうえで、1社で即決せず複数の業者に相見積もりを取り、提示額を上の実売レンジと見比べるのが基本です。衣類を取り扱う業者は<a href="/ranking/" className="underline decoration-gold/40 underline-offset-4 hover:text-gold transition-colors">業者の一覧比較表</a>の取扱ジャンル欄で確認できます。
           </p>
+          <p>
+            ダウン以外も含めたブランド服の売り方と、各社の公式サイトに記載された衣類の取扱条件は<a href="/guide/clothes/" className="underline decoration-gold/40 underline-offset-4 hover:text-gold transition-colors">ブランド服の買取ガイド</a>にまとめています。
+          </p>
         </div>
         <div className="mt-10 flex flex-wrap gap-4">
           <a href="/guide/houhou/" className="btn-gold">買取方法の選び方を読む</a>

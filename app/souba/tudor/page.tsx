@@ -202,6 +202,9 @@ export default function TudorSoubaPage() {
           <p>
             そのうえで、1社で即決せず複数の業者に相見積もりを取り、提示額を上の実売レンジと見比べるのが基本です。時計を扱う業者は<a href="/guide/watch/" className="underline decoration-gold/40 underline-offset-4 hover:text-gold transition-colors">時計の売り方ガイド</a>でまとめています。
           </p>
+          <p>
+            腕時計を取扱ジャンルに挙げている業者のうち、<a href="/reviews/housekihiroba/" className="underline decoration-gold/40 underline-offset-4 hover:text-gold transition-colors">宝石広場</a>と<a href="/reviews/daikokuya/" className="underline decoration-gold/40 underline-offset-4 hover:text-gold transition-colors">大黒屋</a>は、当サイトのレビューで公式サイトに記載された買取方法・手数料を確認できます。動かない・壊れた時計の扱いは業者ごとに違うため、<a href="/guide/damaged/" className="underline decoration-gold/40 underline-offset-4 hover:text-gold transition-colors">状態の悪いブランド品を売るときのガイド</a>で各社の記載を比べてください。
+          </p>
         </div>
         <div className="mt-10 flex flex-wrap gap-4">
           <a href="/guide/watch/" className="btn-gold">時計の売り方ガイドを読む</a>
