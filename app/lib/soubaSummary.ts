@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-24 時点で72ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-24 時点で77ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -951,6 +951,73 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     ],
     "topCat": "スーツケース",
     "topMax": "122,000円",
+    "fetchedAt": "2026年12月24日"
+  },
+  {
+    "slug": "dsquared2",
+    "name": "ディースクエアード",
+    "cats": [
+      "ジャケット",
+      "デニム",
+      "キャップ"
+    ],
+    "topCat": "デニム",
+    "topMax": "168,150円",
+    "fetchedAt": "2026年12月24日"
+  },
+  {
+    "slug": "real-mccoys",
+    "name": "リアルマッコイズ",
+    "cats": [
+      "A-2",
+      "フライトジャケット全体",
+      "ブコ（BUCO）",
+      "デッキジャケット",
+      "スウェット"
+    ],
+    "topCat": "ブコ（BUCO）",
+    "topMax": "286,001円",
+    "fetchedAt": "2026年12月24日"
+  },
+  {
+    "slug": "theory",
+    "name": "セオリー",
+    "cats": [
+      "コート",
+      "ニット",
+      "ワンピース",
+      "パンツ"
+    ],
+    "topCat": "コート",
+    "topMax": "61,622円",
+    "fetchedAt": "2026年12月24日"
+  },
+  {
+    "slug": "pleats-please",
+    "name": "プリーツプリーズ",
+    "cats": [
+      "ワンピース",
+      "スカート",
+      "トップス",
+      "カーディガン",
+      "パンツ"
+    ],
+    "topCat": "ワンピース",
+    "topMax": "330,660円",
+    "fetchedAt": "2026年12月24日"
+  },
+  {
+    "slug": "dunhill",
+    "name": "ダンヒル",
+    "cats": [
+      "ライター",
+      "ビジネスバッグ",
+      "バッグ全体",
+      "長財布",
+      "セカンドバッグ"
+    ],
+    "topCat": "ライター",
+    "topMax": "693,000円",
     "fetchedAt": "2026年12月24日"
   }
 ];
