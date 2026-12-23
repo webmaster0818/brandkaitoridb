@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-23 時点で68ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-24 時点で72ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -900,5 +900,57 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     "topCat": "バッグ全体",
     "topMax": "290,000円",
     "fetchedAt": "2026年12月23日"
+  },
+  {
+    "slug": "agnes-b",
+    "name": "アニエスベー",
+    "cats": [
+      "ジャケット",
+      "コート",
+      "カーディガン",
+      "ニット"
+    ],
+    "topCat": "ジャケット",
+    "topMax": "104,800円",
+    "fetchedAt": "2026年12月24日"
+  },
+  {
+    "slug": "anteprima",
+    "name": "アンテプリマ",
+    "cats": [
+      "ワイヤーバッグ",
+      "スタンダード",
+      "ショルダーバッグ",
+      "トートバッグ",
+      "バッグ全体"
+    ],
+    "topCat": "ワイヤーバッグ",
+    "topMax": "100,000円",
+    "fetchedAt": "2026年12月24日"
+  },
+  {
+    "slug": "mackintosh",
+    "name": "マッキントッシュ",
+    "cats": [
+      "コート",
+      "ダウン",
+      "ジャケット"
+    ],
+    "topCat": "ジャケット",
+    "topMax": "140,000円",
+    "fetchedAt": "2026年12月24日"
+  },
+  {
+    "slug": "zero-halliburton",
+    "name": "ゼロハリバートン",
+    "cats": [
+      "スーツケース",
+      "キャリーケース",
+      "アタッシュケース",
+      "ビジネスバッグ"
+    ],
+    "topCat": "スーツケース",
+    "topMax": "122,000円",
+    "fetchedAt": "2026年12月24日"
   }
 ];

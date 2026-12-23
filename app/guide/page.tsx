@@ -53,6 +53,12 @@ const guides = [
     href: "/guide/shichiya/",
   },
   {
+    eyebrow: "LINE",
+    title: "ブランド品のLINE査定",
+    body: "LINEで写真を送って査定できる業者を公式の記載から一覧にし、回答の金額の扱い、写真の撮り方、品物を送る前に確認する項目をまとめました。",
+    href: "/guide/line-satei/",
+  },
+  {
     eyebrow: "LAW",
     title: "買取の本人確認書類",
     body: "買取で本人確認が求められる理由と、店頭・宅配それぞれの確認方法、1万円未満の例外を古物営業法と施行規則に沿って整理しました。",
