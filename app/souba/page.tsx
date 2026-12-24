@@ -4,9 +4,9 @@ import { SITE_URL } from "../lib/site";
 import Breadcrumbs from "../components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "ブランド相場一覧｜82ブランドの買取相場の目安と落札実績",
+  title: "ブランド相場一覧｜84ブランドの買取相場の目安と落札実績",
   description:
-    "ブランド相場の一覧。ルイ・ヴィトン、エルメス、シャネル、ロレックスなど82ブランド（バッグ・財布・時計・ジュエリー・衣類など）の買取相場の目安を、実際に落札された価格をもとに掲載しています。データの集め方も公開しています。",
+    "ブランド相場の一覧。ルイ・ヴィトン、エルメス、シャネル、ロレックスなど84ブランド（バッグ・財布・時計・ジュエリー・衣類など）の買取相場の目安を、実際に落札された価格をもとに掲載しています。データの集め方も公開しています。",
   alternates: { canonical: `${SITE_URL}/souba/` },
 };
 
@@ -148,6 +148,11 @@ const brands17 = [
   { name: "ラコステ", slug: "lacoste" },
 ];
 
+const brands18 = [
+  { name: "トミーヒルフィガー", slug: "tommy-hilfiger" },
+  { name: "アナスイ", slug: "anna-sui" },
+];
+
 const brands = [
   { name: "エルメス", slug: "hermes" },
   { name: "ルイヴィトン", slug: "louis-vuitton" },
@@ -169,10 +174,10 @@ export default function SoubaPage() {
           <Breadcrumbs items={[{ label: "実売相場" }]} />
           <p className="eyebrow mt-8 mb-4">MARKET DATA</p>
           <h1 className="text-3xl md:text-4xl leading-snug text-ink">
-            ブランド相場一覧（82ブランドの実売データ）
+            ブランド相場一覧（84ブランドの実売データ）
           </h1>
           <p className="mt-5 max-w-2xl text-[0.95rem] leading-loose text-ink-soft">
-            当サイトの相場データは、業者の広告に載る「参考買取価格」ではなく、実際に売買が成立した価格だけを集計して作ります。第1弾10ブランド（2026年8月）に続き、第2弾10ブランド（2026年9月）、第3弾3ブランド・時計6ブランド・第5弾2ブランド・第6弾5ブランド・第7弾4ブランド・第8弾2ブランド・第9弾2ブランド・第10弾5ブランド・第11弾4ブランド・第12弾5ブランド・第13弾5ブランド・第14弾5ブランド・第15弾4ブランド・第16弾5ブランド・第17弾5ブランド（2026年11〜12月）を追加し、計82ブランドの実売データ（出典・取得日付き）を公開中です。データは定期的に再確認し、更新日を明記します。
+            当サイトの相場データは、業者の広告に載る「参考買取価格」ではなく、実際に売買が成立した価格だけを集計して作ります。第1弾10ブランド（2026年8月）に続き、第2弾10ブランド（2026年9月）、第3弾3ブランド・時計6ブランド・第5弾2ブランド・第6弾5ブランド・第7弾4ブランド・第8弾2ブランド・第9弾2ブランド・第10弾5ブランド・第11弾4ブランド・第12弾5ブランド・第13弾5ブランド・第14弾5ブランド・第15弾4ブランド・第16弾5ブランド・第17弾5ブランド・第18弾2ブランド（2026年11〜12月）を追加し、計84ブランドの実売データ（出典・取得日付き）を公開中です。データは定期的に再確認し、更新日を明記します。
           </p>
         </div>
       </section>
@@ -440,13 +445,27 @@ export default function SoubaPage() {
               </li>
             ))}
           </ul>
+          <h2 className="rule-gold text-2xl text-ink mt-14 mb-4">第18弾の2ブランド（2026年12月取得・衣類・財布・バッグ）</h2>
+          <p className="max-w-3xl text-[0.92rem] leading-relaxed text-ink-soft mb-8">
+            トミーヒルフィガー・アナスイを、第1弾〜第17弾と同じ方法で品目・モデル別に集計しました。落札上位がまとめ売りばかりで平均が目安にならない品目は掲載していません。
+          </p>
+          <ul className="grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3 lg:grid-cols-4 max-w-4xl">
+            {brands18.map((b) => (
+              <li key={b.slug} className="flex items-baseline gap-2.5 text-[0.92rem] text-ink-soft">
+                <span className="text-gold text-[0.7rem] shrink-0">◆</span>
+                <a href={`/souba/${b.slug}/`} className="underline decoration-gold/40 underline-offset-4 hover:text-gold transition-colors">
+                  {b.name}の実売相場データ
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
 
-      {/* 82ブランドの一覧表 */}
+      {/* 84ブランドの一覧表 */}
       <section className="mx-auto max-w-6xl px-5 py-14 md:py-18">
-        <h2 className="rule-gold text-2xl text-ink mb-4">82ブランドの最高落札価格一覧</h2>
+        <h2 className="rule-gold text-2xl text-ink mb-4">84ブランドの最高落札価格一覧</h2>
         <p className="max-w-3xl text-[0.92rem] leading-relaxed text-ink-soft mb-6">
           各ブランドページに掲載している実売データのうち、<strong>単品で最も高かった落札価格</strong>を1行ずつまとめました。
           まとめ売り・他ブランド品の混在・フリマ出品を除いた単品出品だけを対象にしています。
