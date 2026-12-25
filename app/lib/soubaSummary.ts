@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-26 時点で89ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-26 時点で93ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -1185,6 +1185,61 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     ],
     "topCat": "コンクエスト",
     "topMax": "1,632,600円",
+    "fetchedAt": "2026年12月26日"
+  },
+  {
+    "slug": "swatch",
+    "name": "スウォッチ",
+    "cats": [
+      "ブランパンとのコラボ",
+      "ムーンスウォッチ",
+      "オメガとのコラボ全体",
+      "クロノグラフ"
+    ],
+    "topCat": "オメガとのコラボ全体",
+    "topMax": "1,081,000円",
+    "fetchedAt": "2026年12月26日"
+  },
+  {
+    "slug": "star-jewelry",
+    "name": "スタージュエリー",
+    "cats": [
+      "ダイヤ入りの品全体",
+      "リング",
+      "ピアス",
+      "ネックレス"
+    ],
+    "topCat": "ピアス",
+    "topMax": "165,840円",
+    "fetchedAt": "2026年12月26日"
+  },
+  {
+    "slug": "citizen",
+    "name": "シチズン",
+    "cats": [
+      "カンパノラ",
+      "ザ・シチズン",
+      "クロノマスター",
+      "プロマスター",
+      "アテッサ",
+      "エクシード",
+      "クロスシー"
+    ],
+    "topCat": "ザ・シチズン",
+    "topMax": "605,000円",
+    "fetchedAt": "2026年12月26日"
+  },
+  {
+    "slug": "agete",
+    "name": "アガット",
+    "cats": [
+      "ネックレス",
+      "K10（10金）の品全体",
+      "リング",
+      "ピアス"
+    ],
+    "topCat": "ネックレス",
+    "topMax": "89,800円",
     "fetchedAt": "2026年12月26日"
   }
 ];
