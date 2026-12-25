@@ -141,7 +141,7 @@ export default function EyewearGuidePage() {
           </p>
           <QuoteTable rows={conditions} />
           <p className="max-w-3xl mt-6 text-[0.84rem] leading-relaxed text-ink-soft">
-            ティファナの宅配買取は、2026年12月20日の確認時点で一時停止中です。このほか、<a href="/reviews/brandcollect/" className={L}>ブランドコレクト</a>と<a href="/reviews/rinkan/" className={L}>RINKAN</a>も、公式サイトの取扱品目にアイウェアや眼鏡を挙げています。
+            ティファナの宅配買取は受付を再開していて、取扱アイテムに「サングラス」があります（2026年12月25日確認）。このほか、<a href="/reviews/brandcollect/" className={L}>ブランドコレクト</a>と<a href="/reviews/rinkan/" className={L}>RINKAN</a>も、公式サイトの取扱品目にアイウェアや眼鏡を挙げています。
           </p>
         </div>
       </section>

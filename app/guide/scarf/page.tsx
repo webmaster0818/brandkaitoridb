@@ -139,7 +139,7 @@ export default function ScarfGuidePage() {
         </p>
         <QuoteTable rows={conditions} />
         <p className="max-w-3xl mt-6 text-[0.84rem] leading-relaxed text-ink-soft">
-          おたからやとコメ兵の記載は、エルメスのスカーフのページのものです。ほかのブランドでも同じ扱いになるかは、申込み前に確認してください。ティファナの宅配買取は、2026年12月20日の確認時点で一時停止中です。
+          おたからやとコメ兵の記載は、エルメスのスカーフのページのものです。ほかのブランドでも同じ扱いになるかは、申込み前に確認してください。ティファナの宅配買取は受付を再開しています（2026年12月25日確認）。
         </p>
       </section>
 

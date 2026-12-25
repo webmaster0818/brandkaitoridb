@@ -65,7 +65,7 @@ const rows = [
 
 // 宅配買取の対応業者（reviews.ts の公式確認済みデータから抽出）
 // 宅配を一時停止中・買取サイトがメンテナンス中の業者は除く。再開を確認したら外す
-const TAKUHAI_PAUSED = ["tifana", "reclo"];
+const TAKUHAI_PAUSED = ["reclo"];
 const takuhai = REVIEWS.filter(
   (r) =>
     r.methods.includes("宅配") &&
