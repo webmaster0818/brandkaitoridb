@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-26 時点で93ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-26 時点で98ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -1240,6 +1240,68 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     ],
     "topCat": "ネックレス",
     "topMax": "89,800円",
+    "fetchedAt": "2026年12月26日"
+  },
+  {
+    "slug": "casio",
+    "name": "カシオ",
+    "cats": [
+      "オシアナス",
+      "プロトレック",
+      "エディフィス",
+      "データバンク"
+    ],
+    "topCat": "オシアナス",
+    "topMax": "643,500円",
+    "fetchedAt": "2026年12月26日"
+  },
+  {
+    "slug": "orient",
+    "name": "オリエント",
+    "cats": [
+      "オリエントスター",
+      "自動巻き全体",
+      "キングダイバー",
+      "グランプリ"
+    ],
+    "topCat": "オリエントスター",
+    "topMax": "336,600円",
+    "fetchedAt": "2026年12月26日"
+  },
+  {
+    "slug": "rado",
+    "name": "ラドー",
+    "cats": [
+      "ゴールデンホース",
+      "ダイヤスター",
+      "フローレンス"
+    ],
+    "topCat": "ダイヤスター",
+    "topMax": "220,000円",
+    "fetchedAt": "2026年12月26日"
+  },
+  {
+    "slug": "luminox",
+    "name": "ルミノックス",
+    "cats": [
+      "クオーツ全体",
+      "3000",
+      "3050",
+      "ネイビーシールズ"
+    ],
+    "topCat": "クオーツ全体",
+    "topMax": "114,400円",
+    "fetchedAt": "2026年12月26日"
+  },
+  {
+    "slug": "corum",
+    "name": "コルム",
+    "cats": [
+      "アドミラルズカップ",
+      "ロムルス"
+    ],
+    "topCat": "アドミラルズカップ",
+    "topMax": "495,000円",
     "fetchedAt": "2026年12月26日"
   }
 ];
