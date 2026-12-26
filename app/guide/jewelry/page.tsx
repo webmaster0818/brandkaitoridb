@@ -77,6 +77,7 @@ export default function JewelryGuidePage() {
       faqs={faqs}
       related={[
         { href: "/ranking/", label: "買取業者の比較表を見る", primary: true },
+        { href: "/guide/antique-jewelry/", label: "アンティークジュエリーの買取ガイドを読む" },
         { href: "/guide/no-box/", label: "箱なし・付属品なしで売る実務を読む" },
         { href: "/guide/", label: "売り方ガイドに戻る" },
       ]}

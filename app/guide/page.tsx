@@ -131,6 +131,12 @@ const guides = [
     href: "/guide/antique-watch/",
   },
   {
+    eyebrow: "ANTIQUE JEWELRY",
+    title: "アンティークジュエリーを売る実務",
+    body: "リング・ブローチ・カメオ・帯留めの実売相場と、古い品・壊れた品・鑑別書なしの扱い、洗う前の注意を公式サイトの記載で整理しました。",
+    href: "/guide/antique-jewelry/",
+  },
+  {
     eyebrow: "NO BOX",
     title: "箱なし・付属品なしで売る",
     body: "箱・保存袋・ギャランティがない品の扱いを、買取業者18社の公式記載を原文で照合。付属品の役割と申込み前の確認点を整理しました。",
