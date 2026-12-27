@@ -144,6 +144,7 @@ const paths = [
   "/reviews/ryouhinkaikan/",
   "/reviews/takayama-shichiten/",
   "/reviews/rinkan/",
+  "/reviews/takakuureru/",
   "/guide/",
   "/guide/houhou/",
   "/guide/line-satei/",
