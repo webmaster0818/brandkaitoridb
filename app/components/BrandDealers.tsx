@@ -5,7 +5,7 @@ import { REVIEWS } from "../lib/reviews";
 export default function BrandDealers({ slug }: { slug: string }) {
   const { brand, rows } = BRAND_DEALERS[slug];
   return (
-    <section id="dealers" className="mx-auto max-w-6xl px-5 py-14 md:py-18">
+    <section id="dealers" className="scroll-mt-32 mx-auto max-w-6xl px-5 py-14 md:py-18">
       <h2 className="rule-gold text-2xl text-ink mb-4">{brand}の買取を公式サイトで案内している業者</h2>
       <p className="max-w-3xl text-[0.92rem] leading-loose text-ink-soft mb-6">
         当サイトのレビュー掲載社のうち、公式サイトに{brand}の買取ページがあることを確認できた{rows.length}社です。付属品がない品や状態の悪い品について、そのページに書かれている内容を原文で並べました。並び順は評価の順位ではありません。
