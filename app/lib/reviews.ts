@@ -331,7 +331,7 @@ export const REVIEWS: Review[] = [
     unconfirmed: [],
     fitFor: "本・ゲームからブランド品まで扱う総合宅配買取のため、ブランド品単体ではなく「家の不用品と一緒にまとめて送りたい」人に向いています。返送料まで無料の明記があるのも試しやすい点です。",
     checkBefore: "実店舗がなく対面査定はできません。高額ブランド品を1点だけ売る場合は、ブランド専門業者との相見積もりで査定額を比べることをおすすめします。",
-    confirmedAt: "2026年12月7日",
+    confirmedAt: "2026年12月28日",
     affiliateUrl: null,
     affiliateHtml:
       `<a href="https://t.felmat.net/fmcl?ak=Q10706V.1.B149861F.B144038V" target="_blank" rel="nofollow noopener">ネットオフのブランド服 宅配買取に申し込む</a><img src="https://t.felmat.net/fmimp/Q10706V.B149861F.B144038V" width="1" height="1" alt="" style="border:none;" />`,
