@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-26 時点で98ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-28 時点で102ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -1303,5 +1303,63 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     "topCat": "アドミラルズカップ",
     "topMax": "495,000円",
     "fetchedAt": "2026年12月26日"
+  },
+  {
+    "slug": "baccarat",
+    "name": "バカラ",
+    "cats": [
+      "アルクール",
+      "マッセナ",
+      "ローハン",
+      "ロックグラス全体",
+      "花瓶（ベース）"
+    ],
+    "topCat": "花瓶（ベース）",
+    "topMax": "301,000円",
+    "fetchedAt": "2026年12月28日"
+  },
+  {
+    "slug": "wedgwood",
+    "name": "ウェッジウッド",
+    "cats": [
+      "ティーポット全体",
+      "コロンビア",
+      "フロレンティーン",
+      "ジャスパー",
+      "ワイルドストロベリー"
+    ],
+    "topCat": "ジャスパー",
+    "topMax": "264,000円",
+    "fetchedAt": "2026年12月28日"
+  },
+  {
+    "slug": "herend",
+    "name": "ヘレンド",
+    "cats": [
+      "フィギュリン（置物）",
+      "ヴィクトリア",
+      "ロスチャイルドバード",
+      "インドの華",
+      "アポニー",
+      "ウィーンの薔薇"
+    ],
+    "topCat": "フィギュリン（置物）",
+    "topMax": "144,000円",
+    "fetchedAt": "2026年12月28日"
+  },
+  {
+    "slug": "lladro",
+    "name": "リヤドロ",
+    "cats": [
+      "馬",
+      "猫",
+      "花と少女",
+      "バレリーナ",
+      "犬",
+      "天使"
+    ],
+    "topCat": "猫",
+    "topMax": "299,335円",
+    "fetchedAt": "2026年12月28日"
   }
 ];

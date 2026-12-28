@@ -218,7 +218,7 @@ export default function Page() {
             <span className="font-bold text-ink">欠けやひびのある食器は、期待しすぎないでください。</span>高く売れるドットコムは査定を受け付けていますが、おたからやは値段が付かない場合もあると説明しています。
           </p>
           <p>
-            <span className="font-bold text-ink">当サイトの相場データには、食器の集計を掲載していません。</span>同じブランドでも、シリーズと客数で価格が変わります。金額は、複数の業者に同じ写真を見せて比べてください。
+            <span className="font-bold text-ink">相場の目安は、4ブランドの落札データで確かめられます。</span><a href="/souba/baccarat/" className={L}>バカラ</a>、<a href="/souba/wedgwood/" className={L}>ウェッジウッド</a>、<a href="/souba/herend/" className={L}>ヘレンド</a>、<a href="/souba/lladro/" className={L}>リヤドロ</a>の平均落札価格をシリーズ別に掲載しています。同じブランドでも、シリーズと客数で価格が変わります。金額は、複数の業者に同じ写真を見せて比べてください。
           </p>
         </div>
       </section>
@@ -243,7 +243,7 @@ export default function Page() {
             <span className="font-bold text-ink">金彩や絵付けのある食器は、強くこすらないでください。</span>高く売れるドットコムは、ほこりや水垢を拭き取ると印象がよくなるとしながら、金彩などを傷めないよう注意を促しています。
           </p>
           <p>
-            <span className="font-bold text-ink">黒ずんだ銀食器は、そのまま出す方法があります。</span>同社は、銀食器の黒ずみは磨けば戻ると説明し、「自己判断で磨きすぎると傷の原因になる」としています。純銀と銀メッキでは価値も手入れの方法も違うため、見分けが付かないうちは磨かないほうが安全です。
+            <span className="font-bold text-ink">黒ずんだ銀食器は、そのまま出す方法があります。</span>同社は、銀食器の黒ずみは磨けば戻ると説明し、「自己判断で磨きすぎると傷の原因になる」としています。純銀と銀メッキでは価値も手入れの方法も違うため、見分けが付かないうちは磨かないほうが安全です。指輪やネックレスの黒ずみの扱いは、<a href="/guide/silver/" className={L}>シルバーアクセサリーの買取ガイド</a>にまとめています。
           </p>
           <p>
             <span className="font-bold text-ink">ブランドは、器の裏側で確かめます。</span>底面の刻印（バックスタンプ）から、ブランドを特定できることがあります。読み取れない場合も、刻印の写真があれば問い合わせに使えます。
