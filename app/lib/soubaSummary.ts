@@ -1,6 +1,6 @@
 // /souba/ ハブの一覧表のデータ。各ブランドページの実売データから機械的に抽出している（手で書いていない）。
 // topMax＝そのブランドで最も高かった単品落札価格（カテゴリ別の行のうち最大。「—」の行は除く）。fetchedAt＝各ページの取得日。
-// 生成: scratchpad/gen_summary.py（2026-12-28 時点で102ブランド）
+// 生成: scratchpad/gen_summary.py（2026-12-29 時点で105ブランド）
 export interface SoubaSummary { slug: string; name: string; cats: string[]; topCat: string; topMax: string; fetchedAt: string }
 export const SOUBA_SUMMARY: SoubaSummary[] = [
   {
@@ -1361,5 +1361,48 @@ export const SOUBA_SUMMARY: SoubaSummary[] = [
     "topCat": "猫",
     "topMax": "299,335円",
     "fetchedAt": "2026年12月28日"
+  },
+  {
+    "slug": "meissen",
+    "name": "マイセン",
+    "cats": [
+      "花瓶",
+      "人形（フィギュリン）",
+      "カップ＆ソーサー全体",
+      "プレート全体",
+      "ブルーオニオン",
+      "波の戯れ"
+    ],
+    "topCat": "カップ＆ソーサー全体",
+    "topMax": "660,001円",
+    "fetchedAt": "2026年12月29日"
+  },
+  {
+    "slug": "royal-copenhagen",
+    "name": "ロイヤルコペンハーゲン",
+    "cats": [
+      "フローラダニカ",
+      "カップ＆ソーサー全体",
+      "ブルーフルーテッド",
+      "フィギュリン（置物）",
+      "イヤープレート"
+    ],
+    "topCat": "フローラダニカ",
+    "topMax": "1,161,380円",
+    "fetchedAt": "2026年12月29日"
+  },
+  {
+    "slug": "noritake",
+    "name": "ノリタケ",
+    "cats": [
+      "ダイヤモンドコレクション",
+      "オールドノリタケ",
+      "ティーポット全体",
+      "プレート全体",
+      "カップ＆ソーサー全体"
+    ],
+    "topCat": "ティーポット全体",
+    "topMax": "168,000円",
+    "fetchedAt": "2026年12月29日"
   }
 ];
