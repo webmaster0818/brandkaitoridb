@@ -3,7 +3,7 @@ import { REVIEWS } from "../lib/reviews";
 
 /** ブランド名の買取を公式に案内している業者の表。業者名はレビューへのリンク、買取方法は reviews.ts から。 */
 export default function BrandDealers({ slug }: { slug: string }) {
-  const { brand, rows } = BRAND_DEALERS[slug];
+  const { brand, rows, at = BRAND_DEALERS_AT } = BRAND_DEALERS[slug];
   return (
     <section id="dealers" className="scroll-mt-32 mx-auto max-w-6xl px-5 py-14 md:py-18">
       <h2 className="rule-gold text-2xl text-ink mb-4">{brand}の買取を公式サイトで案内している業者</h2>
@@ -32,7 +32,7 @@ export default function BrandDealers({ slug }: { slug: string }) {
                   <td>
                     <ul className="space-y-1">
                       {d.quotes.map((q) => (
-                        <li key={q}>{q.startsWith("「") ? `『${q}』` : `「${q}」`}</li>
+                        <li key={q}>{q.includes("「") ? `『${q}』` : `「${q}」`}</li>
                       ))}
                     </ul>
                   </td>
@@ -43,7 +43,7 @@ export default function BrandDealers({ slug }: { slug: string }) {
         </table>
       </div>
       <p className="mt-4 max-w-3xl text-[0.85rem] leading-relaxed text-muted">
-        ※出典：各社公式サイトの{brand}買取ページ（{BRAND_DEALERS_AT}確認）。表にない業者が{brand}を扱わないという意味ではありません。買取できるかどうかと金額は査定で決まります。送料・キャンセル時の費用は各社のレビューで確認できます。
+        ※出典：各社公式サイトの{brand}買取ページ（{at}確認）。表にない業者が{brand}を扱わないという意味ではありません。買取できるかどうかと金額は査定で決まります。送料・キャンセル時の費用は各社のレビューで確認できます。
       </p>
     </section>
   );
