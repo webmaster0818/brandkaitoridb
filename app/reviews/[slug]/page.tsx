@@ -160,6 +160,36 @@ export default async function ReviewDetailPage({
         </p>
       </section>
 
+      {/* 買取方法ごとの条件（公式の記載・2026-12-30） */}
+      {r.methodTable && (
+        <section className="mx-auto max-w-6xl px-5 pb-14 md:pb-18" id="methods">
+          <h2 className="rule-gold text-2xl text-ink mb-6">宅配・出張・店頭の条件の違い</h2>
+          <div className="overflow-x-auto">
+            <table className="table-lux min-w-[760px]">
+              <thead>
+                <tr>
+                  <th className="w-32 text-left">項目</th>
+                  <th className="text-left">宅配買取</th>
+                  <th className="text-left">出張買取</th>
+                  <th className="text-left">店頭買取</th>
+                </tr>
+              </thead>
+              <tbody>
+                {r.methodTable.rows.map((x) => (
+                  <tr key={x.label}>
+                    <th className="text-left">{x.label}</th>
+                    <td>{x.takuhai}</td>
+                    <td>{x.shutcho}</td>
+                    <td>{x.tento}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 text-[0.8rem] text-muted">{r.methodTable.note}</p>
+        </section>
+      )}
+
       {/* 手数料 */}
       <section className="bg-ivory-deep border-y border-line">
         <div className="mx-auto max-w-6xl px-5 py-14 md:py-18">
@@ -196,6 +226,24 @@ export default async function ReviewDetailPage({
           </ul>
         </div>
       </section>
+
+      {r.itemNotes && (
+        <section className="mx-auto max-w-6xl px-5 pb-14 md:pb-18" id="items">
+          <div className="max-w-3xl">
+            <h2 className="rule-gold text-2xl text-ink mb-6">買取できないもの・金額に影響すること</h2>
+            {r.itemNotes.map((x) => (
+              <div key={x.title} className="mb-6">
+                <h3 className="text-lg text-ink mb-2">{x.title}</h3>
+                <p className="text-[0.92rem] leading-relaxed text-ink-soft">{x.body}</p>
+              </div>
+            ))}
+            <p className="text-[0.8rem] text-muted">
+              出典: {r.name}公式サイト（確認日 {r.confirmedAt}）。ほかの業者の条件は
+              <a href="/guide/not-accepted/">買取できないものの比較</a>にまとめています。
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* 確認できなかったこと */}
       {r.unconfirmed.length > 0 && (
