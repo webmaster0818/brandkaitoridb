@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { SITE_URL } from "../../lib/site";
 import Breadcrumbs from "../../components/Breadcrumbs";
+import BrandDealers from "../../components/BrandDealers";
 
 export const metadata: Metadata = {
   title: "ラルフローレンの実売相場データ｜買取相場の目安【2026年12月】",
   description:
-    "ラルフローレンのポロベア・RRL デニムジャケット・ニット・ジャケット・ポロシャツについて、オークションで売買が成立した価格を集計。落札件数・平均落札価格・単品の最高値を出典・取得日とともに公開します。",
+    "ラルフローレンのポロベア・RRL デニムジャケット・ニット・ジャケット・ポロシャツについて、オークションで売買が成立した価格を集計。平均落札価格・最高値を出典つきで公開し、買取を公式に案内する3社の条件も比較します。",
   alternates: { canonical: `${SITE_URL}/souba/ralph-lauren/` },
 };
 
@@ -101,6 +102,7 @@ export default function RalphLaurenSoubaPage() {
               ))}
             </ul>
             <p className="mt-2 text-[0.8rem] text-muted">下の表と同じ数値です（出典・取得日は表の注記を参照）。買取査定額は実売より低くなるのが一般的です。</p>
+            <p className="mt-2 text-[0.9rem]"><a href="#dealers" className="text-gold underline underline-offset-2">ラルフローレンの買取を公式に案内している3社を見る</a></p>
           </div>
           <div className="note-box mt-8 max-w-3xl">
             <p className="font-bold text-ink mb-1">実売価格は買取査定額とは異なります</p>
@@ -195,6 +197,9 @@ export default function RalphLaurenSoubaPage() {
           </div>
         </div>
       </section>
+
+      {/* 買取を案内している業者 */}
+      <BrandDealers slug="ralph-lauren" />
 
       {/* 売る前の準備 */}
       <section className="mx-auto max-w-6xl px-5 py-14 md:py-18">
