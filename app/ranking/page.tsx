@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SITE_URL } from "../lib/site";
 import Breadcrumbs from "../components/Breadcrumbs";
 import { REVIEWS } from "../lib/reviews";
+import { LINE_NOTES } from "../lib/lineSatei";
 
 export const metadata: Metadata = {
   title: "ブランド買取業者36社の比較表｜買取方法・取扱ジャンル・相見積もりの進め方",
@@ -28,31 +29,12 @@ const axes = [
   },
 ];
 
-// レビュー公開済みは slug を持ち /reviews/ へリンクする。未公開(確認中)は slug: null
-const partners: { name: string; slug: string | null }[] = [
-  { name: "ブランドオフ", slug: "brandoff" },
-  { name: "エコスタイル", slug: "ecostyle" },
-  { name: "コメ兵", slug: "komehyo" },
-  { name: "ファーストクラス", slug: "first-class" },
-  { name: "買取大吉", slug: "kaitori-daikichi" },
-  { name: "いくらや", slug: "ikuraya" },
-  { name: "Librand", slug: "librand" },
-  { name: "RECLO", slug: "reclo" },
-  { name: "ウリエル", slug: "uriel" },
-  { name: "Tifana", slug: "tifana" },
-  { name: "あきなや", slug: "akinaya" },
-  { name: "ブランドゥール", slug: "brandoule" },
-  { name: "ネットオフ", slug: "netoff" },
-  { name: "カインドオル", slug: "kindal" },
-  { name: "まねきや", slug: "manekiya" },
-  { name: "なんぼや", slug: "nanboya" },
-  { name: "RIBLA", slug: "ribla" },
-  { name: "ザ・ゴールド", slug: "the-gold" },
-  { name: "おたからや", slug: "otakaraya" },
-  { name: "大黒屋", slug: "daikokuya" },
-  { name: "エコリング", slug: "ecoring" },
-  { name: "ギャラリーレア", slug: "galleryrare" },
-];
+// 来店・発送の前に金額の目安を聞ける業者（LINE査定ガイドと同じデータ）
+const netSatei = LINE_NOTES.map((n) => {
+  const r = REVIEWS.find((x) => x.slug === n.slug);
+  if (!r) throw new Error(`reviews.ts に ${n.slug} がありません`);
+  return { ...n, name: r.name, methods: r.methods.join("・") };
+});
 
 const aggregators = ["おいくら", "ヒカカク", "みんなの買取"];
 
@@ -113,6 +95,41 @@ export default function RankingPage() {
         </div>
       </section>
 
+      {/* ネット査定 */}
+      <section id="net-satei" className="bg-ivory-deep border-b border-line">
+        <div className="mx-auto max-w-6xl px-5 py-14 md:py-18">
+          <h2 className="rule-gold text-2xl text-ink mb-4">ネット査定で先に金額の目安を聞ける業者</h2>
+          <p className="max-w-3xl text-[0.92rem] leading-relaxed text-ink-soft mb-6">
+            写真を送って、来店や発送の前に金額の目安を聞ける業者です。レビューの作成時に、公式サイトでLINE査定などの記載を確認できた{netSatei.length}社を並べました。回答は目安や概算で、実物を見たあとに変わる場合があります。表にない業者にも、ネット査定に対応している業者がある可能性があります。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="table-lux min-w-[680px]">
+              <thead>
+                <tr>
+                  <th>業者</th>
+                  <th>ネット査定の案内</th>
+                  <th>査定後に進める買取方法</th>
+                </tr>
+              </thead>
+              <tbody>
+                {netSatei.map((n) => (
+                  <tr key={n.slug}>
+                    <td className="font-bold">
+                      <a href={`/reviews/${n.slug}/`} className="text-gold underline underline-offset-2">{n.name}</a>
+                    </td>
+                    <td>{n.note}</td>
+                    <td>{n.methods}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 max-w-3xl text-[0.88rem] leading-relaxed text-ink-soft">
+            送る写真の撮り方と、品物を発送する前に確認する項目は<a href="/guide/line-satei/" className="underline decoration-gold/50 underline-offset-4 hover:text-ink">ブランド品のLINE査定</a>にまとめています。
+          </p>
+        </div>
+      </section>
+
       {/* 比較の考え方 */}
       <section className="mx-auto max-w-6xl px-5 py-14 md:py-18">
         <h2 className="rule-gold text-2xl text-ink mb-4">比較の考え方 — 3つの軸</h2>
@@ -164,16 +181,12 @@ export default function RankingPage() {
             掲載している業者は、すべて公式サイトでの確認を終えてレビューを公開しています。業者名からレビューへ進めます。
           </p>
           <ul className="grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3 lg:grid-cols-4 max-w-4xl">
-            {partners.map((p) => (
-              <li key={p.name} className="flex items-baseline gap-2.5 text-[0.92rem] text-ink-soft">
+            {REVIEWS.map((r) => (
+              <li key={r.slug} className="flex items-baseline gap-2.5 text-[0.92rem] text-ink-soft">
                 <span className="text-gold text-[0.7rem] shrink-0">◆</span>
-                {p.slug ? (
-                  <a href={`/reviews/${p.slug}/`} className="underline decoration-gold/50 underline-offset-4 hover:text-ink">
-                    {p.name}
-                  </a>
-                ) : (
-                  p.name
-                )}
+                <a href={`/reviews/${r.slug}/`} className="underline decoration-gold/50 underline-offset-4 hover:text-ink">
+                  {r.name}
+                </a>
               </li>
             ))}
           </ul>
@@ -192,7 +205,7 @@ export default function RankingPage() {
           </ul>
 
           <div className="note-box mt-10 max-w-3xl">
-            掲載順・掲載の有無は当サイトによる評価・推奨を意味するものではありません。レビューは公式サイトで確認できた事実の整理であり、各社公式サイトへのリンク（アフィリエイト計測リンク）は提携完了後に順次設置します。
+            掲載順・掲載の有無は当サイトによる評価・推奨を意味するものではありません。レビューは公式サイトで確認できた事実の整理であり、提携している業者のレビューには、広告（アフィリエイト）リンクを掲載しています。
           </div>
         </div>
       </section>

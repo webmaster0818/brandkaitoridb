@@ -106,6 +106,17 @@ export default function NotAcceptedGuidePage() {
             <p className="mt-2 text-[0.8rem] text-ink-soft">当サイトの確認日：{kindal.confirmedAt}。最新の条件は申し込み前に公式サイトでご確認ください。詳しくは<a href="/reviews/kindal/" className="underline">カインドオルの検証レビュー</a>へ。</p>
           </div>
         )}
+        <div id="ryouhinkaikan" className="note-box mt-6 max-w-3xl">
+          <p className="font-bold text-ink mb-1">例：良品買館の買取できないもの（18社の照合とは別に、公式「法令によりお取扱いできない品物」を確認）</p>
+          <ul className="list-disc pl-5 text-[0.88rem] leading-relaxed">
+            <li>ブランド品の模造品</li>
+            <li>住所・名前の入った品物、ネーム入りの衣類</li>
+            <li>状態が著しく劣化しているもの、故障品、動作確認ができない品物</li>
+            <li>使用済みの水着・ストッキング・靴下・下着・肌着など</li>
+            <li>日本語表記のない香水・液体化粧品</li>
+          </ul>
+          <p className="mt-2 text-[0.8rem] text-ink-soft">当サイトの確認日：2026年12月30日。家電や家具を含む総合リユース店のため、ブランド品に関係する項目を抜き出しました。詳しくは<a href="/reviews/ryouhinkaikan/#items" className="underline">良品買館の検証レビュー</a>へ。</p>
+        </div>
       </section>
 
       <section className="bg-ivory-deep border-y border-line">

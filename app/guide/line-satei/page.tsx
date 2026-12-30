@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE_URL } from "../../lib/site";
 import { REVIEWS } from "../../lib/reviews";
+import { LINE_NOTES } from "../../lib/lineSatei";
 import Breadcrumbs from "../../components/Breadcrumbs";
 
 export const metadata: Metadata = {
@@ -9,46 +10,6 @@ export const metadata: Metadata = {
     "ブランド品をLINEで査定できる業者を、公式サイトの記載をもとに一覧にしました。各社の回答の扱い、査定後に進める買取方法、送る写真と確認しておきたい条件をまとめています。",
   alternates: { canonical: `${SITE_URL}/guide/line-satei/` },
 };
-
-// LINE査定の記載は app/lib/reviews.ts（公式サイトで確認済み）の内容を短くまとめたもの。新しい事実は足していない。
-// 業者名・買取方法・確認日は reviews.ts から描画する。RECLO は買取サイトのメンテナンス中のため表に入れず注記する。
-const LINE_NOTES: { slug: string; note: string; care: string }[] = [
-  {
-    slug: "first-class",
-    note: "写真を送ると金額を提示。24時間受付",
-    care: "店舗はなく、出張は東京都・神奈川県・千葉県・埼玉県。宅配をキャンセルしたときの返送料の負担は記載なし",
-  },
-  {
-    slug: "librand",
-    note: "取り扱いジャンルごとにLINE査定を案内",
-    care: "宅配の送料と査定料は同社負担・無料",
-  },
-  {
-    slug: "galleryrare",
-    note: "LINE・メール・電話で事前査定を受けてから品物を送る流れ",
-    care: "事前査定を受けずに送った品物は、全額補償の対象外",
-  },
-  {
-    slug: "urucoco",
-    note: "Web・LINE・ビデオ通話・電話で事前査定",
-    care: "ビデオ査定の金額は「あくまで目安の金額」。宅配は事前の申込みなしに送ると受け取ってもらえないことがある",
-  },
-  {
-    slug: "maruka",
-    note: "LINE・電話・メールで事前査定",
-    care: "実物を確認したあとの金額は変わる場合がある。30万円を超える品物は、事前査定を利用すると全額分の保険が付く",
-  },
-  {
-    slug: "allu",
-    note: "写真を送ると、最短即日で概算の査定額を案内",
-    care: "当サイトで公式の記載を確認できた買取方法は店頭のみ",
-  },
-  {
-    slug: "takayama-shichiten",
-    note: "写真を送ると、買取価格の目安を無料で返信",
-    care: "店頭・宅配のどちらにも進める。買取できない品物を宅配で送った場合の返送料は利用者負担",
-  },
-];
 
 const rows = LINE_NOTES.map((n) => {
   const r = REVIEWS.find((x) => x.slug === n.slug);

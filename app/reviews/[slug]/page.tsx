@@ -238,7 +238,7 @@ export default async function ReviewDetailPage({
               </div>
             ))}
             <p className="text-[0.8rem] text-muted">
-              出典: {r.name}公式サイト（確認日 {r.confirmedAt}）。ほかの業者の条件は
+              出典: {r.name}公式サイト（確認日 {r.itemNotesAt ?? r.confirmedAt}）。ほかの業者の条件は
               <a href="/guide/not-accepted/">買取できないものの比較</a>にまとめています。
             </p>
           </div>
